@@ -1,0 +1,110 @@
+feature,raw_missing,clean_missing
+SnapshotDate,0,0.0
+Model,0,0.0
+API ID,0,0.0
+Company,0,0.0
+Size,0,0.0
+Hardware,0,0.0
+Host,0,0.0
+length,0,0.0
+Query Length,0,0.0
+AA-LCR (Long Context Reasoning),11197,11197.0
+AA-OmniscienceAccuracy,28816,28816.0
+AA-OmniscienceNon-HallucinationRate,35800,35800.0
+AIME 2024 (Competition Math),53791,
+AIME 2025 (Competition Math),18063,
+APEX-Agents-AA,59833,
+Artificial Analysis Intelligence Index,15931,15931.0
+ArtificialAnalysisOmniscience Index,25538,
+Atlantic Flight Equiv. – 100B Prompts (TonsCO2e),5,
+Atlantic Flight Equiv. – 1B Prompts (TonsCO2e),5,
+Atlantic Flight Equiv. – 50B Prompts (TonsCO2e),5,
+CIF,0,
+Carbon Emissions of 1 Billion Prompts (TonsCO2e),5,
+Carbon Emissions of 100 Billion Prompts (TonsCO2e),5,
+Carbon Emissions of 50 Billion Prompts (TonsCO2e),5,
+Chatbot Arena,59926,
+ContextWindow,0,0.0
+CritPt (Physics Reasoning),25118,
+Energy Consumption of 1 Billion Prompts (MWh),5,
+Energy Consumption of 100 Billion Prompts (MWh),5,
+Energy Consumption of 50 Billion Prompts (MWh),5,
+First AnswerToken (s),0,0.0
+GDPval-AA,33498,33498.0
+GPQA Diamond (Scientific Reasoning),9502,9502.0
+GPUs Power Draw,0,
+Gasoline Car Equiv. – 100B Prompts (TonsCO2e),5,
+Gasoline Car Equiv. – 1B Prompts (TonsCO2e),5,
+Gasoline Car Equiv. – 50B Prompts (TonsCO2e),5,
+Household Energy Equiv. – 100B Prompts (MWh),5,
+Household Energy Equiv. – 1B Prompts (MWh),5,
+Household Energy Equiv. – 50B Prompts (MWh),5,
+HumanEval (Coding),54285,54285.0
+Humanity's Last Exam (Reasoning & Knowledge),9866,
+IFBench (Instruction Following),15591,15591.0
+LiveCodeBench (Coding),9869,9869.0
+MMLU-Pro (Reasoning & Knowledge),47601,47601.0
+MMMU-Pro (Visual Reasoning),35814,
+Math 500 (Competition Math),53715,53715.0
+Max GPU Power Utilization,0,
+Mean Combined Carbon (gCO2e),5,5.0
+Mean Combined Energy (Wh),5,5.0
+"Mean Combined Water (Site & Source, mL)",5,5.0
+"Mean Combined Water (Site, mL)",5,
+"Mean Combined Water (Source, mL)",5,
+Mean Max Carbon (gCO2e),5,
+Mean Max Energy (Wh),5,
+"Mean Max Water (Site & Source, mL)",5,
+"Mean Max Water (Site, mL)",5,
+"Mean Max Water (Source, mL)",5,
+Mean Min Carbon (gCO2e),5,
+Mean Min Energy (Wh),5,
+"Mean Min Water (Site & Source, mL)",5,
+"Mean Min Water (Site, mL)",5,
+"Mean Min Water (Source, mL)",5,
+MedianFirst Chunk (s),0,0.0
+MedianTokens/s,0,0.0
+Min GPU Power Utilization,0,
+Non-GPU Power Utilization,0,
+Non-GPUs Power Draw,0,
+Olympic Swimming Pools Equiv. – 100B Prompts (kL),5,
+Olympic Swimming Pools Equiv. – 1B Prompts (kL),5,
+Olympic Swimming Pools Equiv. – 50B Prompts (kL),5,
+P25First Chunk (s),0,
+P25Tokens/s,0,
+P5First Chunk (s),0,
+P5Tokens/s,0,0.0
+P75First Chunk (s),0,
+P75Tokens/s,0,
+P95First Chunk (s),0,0.0
+P95Tokens/s,0,
+PUE,0,
+People Annual Drinking Water Equiv. – 100B Prompts (kL),5,
+People Annual Drinking Water Equiv. – 1B Prompts (kL),5,
+People Annual Drinking Water Equiv. – 50B Prompts (kL),5,
+SciCode (Coding),9797,9797.0
+Std Combined Carbon (gCO2e),5,5.0
+Std Combined Energy (Wh),5,5.0
+"Std Combined Water (Site & Source, mL)",5,5.0
+"Std Combined Water (Site, mL)",5,
+"Std Combined Water (Source, mL)",5,
+Std Max Carbon (gCO2e),5,
+Std Max Energy (Wh),5,
+"Std Max Water (Site & Source, mL)",5,
+"Std Max Water (Site, mL)",5,
+"Std Max Water (Source, mL)",5,
+Std Min Carbon (gCO2e),5,
+Std Min Energy (Wh),5,
+"Std Min Water (Site & Source, mL)",5,
+"Std Min Water (Site, mL)",5,
+"Std Min Water (Source, mL)",5,
+Terminal-Bench Hard (Agentic Coding & Terminal Use),12557,
+University Energy Equiv. – 100B Prompts (MWh),5,
+University Energy Equiv. – 1B Prompts (MWh),5,
+University Energy Equiv. – 50B Prompts (MWh),5,
+WUE (Site),0,
+WUE (Source),0,
+Water Consumption of 1 Billion Prompts (Kiloliter),5,
+Water Consumption of 100 Billion Prompts (Kiloliter),5,
+Water Consumption of 50 Billion Prompts (Kiloliter),5,
+𝜏²-Bench Telecom (Agentic Tool Use),10122,

@@ -1,0 +1,38 @@
+{
+  "raw": {
+    "rows": 59926,
+    "columns": 109,
+    "models": 82,
+    "api_ids": 62,
+    "providers": 8,
+    "snapshots": 402
+  },
+  "clean": {
+    "rows": 59926,
+    "columns": 33,
+    "models": 82,
+    "api_ids": 62,
+    "providers": 8,
+    "snapshots": 402
+  },
+  "exact_duplicates_removed": 0,
+  "conflicting_rows": 1020,
+  "conflicting_keys": 501,
+  "invalid_values_to_null": {},
+  "entirely_empty": [
+    "Chatbot Arena"
+  ],
+  "output_tokens": {
+    "Short": 300,
+    "Medium": 1000,
+    "Long": 1500,
+    "Extra Long": 2000
+  },
+  "decisions": [
+    "Exact raw duplicates only were removed. Conflicting keys were retained for investigation.",
+    "Blank and sentinel benchmarks remain null. Explicit zero remains a score.",
+    "Percent signs were stripped to retain percentage points. Index and signed accuracy scales were preserved.",
+    "Context suffixes use decimal k/m. Outlier flags are descriptive and do not remove observations.",
+    "All related environmental quantities and performance inputs are excluded from ML predictors."
+  ]
+}

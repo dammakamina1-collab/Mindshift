@@ -1,0 +1,6557 @@
+{
+  "providers": [
+    {
+      "name": "OpenAI",
+      "value": 25861
+    },
+    {
+      "name": "Meta",
+      "value": 12956
+    },
+    {
+      "name": "Anthropic",
+      "value": 6217
+    },
+    {
+      "name": "DeepSeek",
+      "value": 4309
+    },
+    {
+      "name": "xAI",
+      "value": 4059
+    },
+    {
+      "name": "Google",
+      "value": 3025
+    },
+    {
+      "name": "Mistral AI",
+      "value": 2761
+    },
+    {
+      "name": "Moonshot",
+      "value": 738
+    }
+  ],
+  "models": [
+    {
+      "name": "DeepSeek V3 (DeepSeek)",
+      "value": 1116
+    },
+    {
+      "name": "Claude 4 Sonnet",
+      "value": 1015
+    },
+    {
+      "name": "Grok 3 mini Reasoning (high) Fast",
+      "value": 1015
+    },
+    {
+      "name": "Grok 3 mini Reasoning (high)",
+      "value": 1015
+    },
+    {
+      "name": "Gemini 2.5 Flash (Vertex)",
+      "value": 1015
+    },
+    {
+      "name": "DeepSeek R1 (Azure)",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4o (Nov)",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4o mini",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.1 8B",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.1 405B Latency Optimized",
+      "value": 1015
+    },
+    {
+      "name": "Llama 4 Scout",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.3 70B",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4.1 nano",
+      "value": 1015
+    },
+    {
+      "name": "Llama 4 Maverick",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4.1 mini",
+      "value": 1015
+    },
+    {
+      "name": "DeepSeek V3 (Azure)",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4.1",
+      "value": 1015
+    },
+    {
+      "name": "Claude 4 Opus",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4o (Aug)",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4o (May)",
+      "value": 1015
+    },
+    {
+      "name": "GPT-4 Turbo",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.1 70B Standard",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.2 1B",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.2 3B",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.1 70B Latency Optimized",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.2 11B (Vision)",
+      "value": 1015
+    },
+    {
+      "name": "Grok 3 Fast",
+      "value": 1015
+    },
+    {
+      "name": "Llama 3.2 90B (Vision)",
+      "value": 1015
+    },
+    {
+      "name": "Mistral Medium 3",
+      "value": 1015
+    },
+    {
+      "name": "o3-mini",
+      "value": 1013
+    },
+    {
+      "name": "o3-mini (high)",
+      "value": 1010
+    },
+    {
+      "name": "GPT-5 mini (minimal)",
+      "value": 1002
+    },
+    {
+      "name": "GPT-5 mini (medium)",
+      "value": 1002
+    },
+    {
+      "name": "o3",
+      "value": 1001
+    },
+    {
+      "name": "o3-pro",
+      "value": 1001
+    },
+    {
+      "name": "GPT-5 (low)",
+      "value": 1001
+    },
+    {
+      "name": "GPT-5 (minimal)",
+      "value": 1001
+    },
+    {
+      "name": "o1",
+      "value": 1001
+    },
+    {
+      "name": "GPT-5 nano (minimal)",
+      "value": 1000
+    },
+    {
+      "name": "Gemini 2.5 Pro Vertex",
+      "value": 995
+    },
+    {
+      "name": "GPT-5 (medium)",
+      "value": 989
+    },
+    {
+      "name": "o4-mini (high)",
+      "value": 989
+    },
+    {
+      "name": "GPT-5 nano (medium)",
+      "value": 987
+    },
+    {
+      "name": "GPT-5 mini (high)",
+      "value": 985
+    },
+    {
+      "name": "GPT-5 (high)",
+      "value": 981
+    },
+    {
+      "name": "GPT-5 nano (high)",
+      "value": 981
+    },
+    {
+      "name": "Gemini 2.5 Pro (AI Studio)",
+      "value": 976
+    },
+    {
+      "name": "Mistral Large 2 (AWS)",
+      "value": 904
+    },
+    {
+      "name": "Llama 3.1 405B Standard",
+      "value": 879
+    },
+    {
+      "name": "Claude 4.1 Opus",
+      "value": 850
+    },
+    {
+      "name": "Claude 4.5 Haiku",
+      "value": 850
+    },
+    {
+      "name": "Claude 4.5 Sonnet",
+      "value": 850
+    },
+    {
+      "name": "Kimi K2 Thinking",
+      "value": 738
+    },
+    {
+      "name": "Grok 4",
+      "value": 699
+    },
+    {
+      "name": "Claude 3 Haiku",
+      "value": 626
+    },
+    {
+      "name": "GPT-3.5 Turbo",
+      "value": 456
+    },
+    {
+      "name": "Llama 3 8B",
+      "value": 456
+    },
+    {
+      "name": "GPT-4",
+      "value": 456
+    },
+    {
+      "name": "Llama 3 70B",
+      "value": 456
+    },
+    {
+      "name": "Claude 3.5 Haiku",
+      "value": 429
+    },
+    {
+      "name": "GPT-4o (Mar)",
+      "value": 423
+    },
+    {
+      "name": "DeepSeek V3.2",
+      "value": 411
+    },
+    {
+      "name": "DeepSeek V3.2 Exp",
+      "value": 411
+    },
+    {
+      "name": "GPT-4o (ChatGPT)",
+      "value": 310
+    },
+    {
+      "name": "Mistral Large 2 (Azure)",
+      "value": 297
+    },
+    {
+      "name": "DeepSeek R1 (DeepSeek) [128k]",
+      "value": 258
+    },
+    {
+      "name": "Mistral NeMo",
+      "value": 225
+    },
+    {
+      "name": "Claude 3 Opus",
+      "value": 219
+    },
+    {
+      "name": "Claude 3.7 Sonnet",
+      "value": 219
+    },
+    {
+      "name": "Mistral Small (Feb)",
+      "value": 209
+    },
+    {
+      "name": "Claude 3.5 Sonnet (Oct)",
+      "value": 144
+    },
+    {
+      "name": "o1-mini",
+      "value": 140
+    },
+    {
+      "name": "Grok 3 mini Reasoning (low) Fast",
+      "value": 111
+    },
+    {
+      "name": "Grok 3 mini Reasoning (low)",
+      "value": 111
+    },
+    {
+      "name": "Mistral Large 2 (Nov)",
+      "value": 111
+    },
+    {
+      "name": "Grok 3",
+      "value": 93
+    },
+    {
+      "name": "Gemini 2.5 Pro (AI_Studio)",
+      "value": 39
+    },
+    {
+      "name": "DeepSeek R1 (DeepSeek)",
+      "value": 36
+    },
+    {
+      "name": "DeepSeek V3.2 Speciale",
+      "value": 29
+    },
+    {
+      "name": "DeepSeek R1 (DeepSeek) [64k]",
+      "value": 18
+    },
+    {
+      "name": "GPT-5.1",
+      "value": 6
+    },
+    {
+      "name": "GPT-5.1 (high)",
+      "value": 6
+    }
+  ],
+  "lengths": [
+    {
+      "name": "1500",
+      "value": 22672
+    },
+    {
+      "name": "1000",
+      "value": 18848
+    },
+    {
+      "name": "300",
+      "value": 13933
+    },
+    {
+      "name": "2000",
+      "value": 4473
+    }
+  ],
+  "missing": [
+    {
+      "name": "Artificial Analysis Intelligence Index",
+      "before": 26.58,
+      "after": 26.58
+    },
+    {
+      "name": "IFBench (Instruction Following)",
+      "before": 26.02,
+      "after": 26.02
+    },
+    {
+      "name": "MMLU-Pro (Reasoning & Knowledge)",
+      "before": 79.43,
+      "after": 79.43
+    },
+    {
+      "name": "AA-LCR (Long Context Reasoning)",
+      "before": 18.68,
+      "after": 18.68
+    },
+    {
+      "name": "AA-OmniscienceAccuracy",
+      "before": 48.09,
+      "after": 48.09
+    },
+    {
+      "name": "AA-OmniscienceNon-HallucinationRate",
+      "before": 59.74,
+      "after": 59.74
+    },
+    {
+      "name": "GDPval-AA",
+      "before": 55.9,
+      "after": 55.9
+    },
+    {
+      "name": "HumanEval (Coding)",
+      "before": 90.59,
+      "after": 90.59
+    },
+    {
+      "name": "LiveCodeBench (Coding)",
+      "before": 16.47,
+      "after": 16.47
+    },
+    {
+      "name": "SciCode (Coding)",
+      "before": 16.35,
+      "after": 16.35
+    },
+    {
+      "name": "Math 500 (Competition Math)",
+      "before": 89.64,
+      "after": 89.64
+    },
+    {
+      "name": "GPQA Diamond (Scientific Reasoning)",
+      "before": 15.86,
+      "after": 15.86
+    },
+    {
+      "name": "First AnswerToken (s)",
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "name": "MedianFirst Chunk (s)",
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "name": "MedianTokens/s",
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "name": "P95First Chunk (s)",
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "name": "P5Tokens/s",
+      "before": 0.0,
+      "after": 0.0
+    },
+    {
+      "name": "Mean Combined Energy (Wh)",
+      "before": 0.01,
+      "after": 0.01
+    },
+    {
+      "name": "Mean Combined Carbon (gCO2e)",
+      "before": 0.01,
+      "after": 0.01
+    },
+    {
+      "name": "Mean Combined Water (Site & Source, mL)",
+      "before": 0.01,
+      "after": 0.01
+    }
+  ],
+  "coverage": [
+    {
+      "name": "Artificial Analysis Intelligence Index",
+      "value": 73.42
+    },
+    {
+      "name": "IFBench (Instruction Following)",
+      "value": 73.98
+    },
+    {
+      "name": "MMLU-Pro (Reasoning & Knowledge)",
+      "value": 20.57
+    },
+    {
+      "name": "AA-LCR (Long Context Reasoning)",
+      "value": 81.32
+    },
+    {
+      "name": "AA-OmniscienceAccuracy",
+      "value": 51.91
+    },
+    {
+      "name": "AA-OmniscienceNon-HallucinationRate",
+      "value": 40.26
+    },
+    {
+      "name": "GDPval-AA",
+      "value": 44.1
+    },
+    {
+      "name": "HumanEval (Coding)",
+      "value": 9.41
+    },
+    {
+      "name": "LiveCodeBench (Coding)",
+      "value": 83.53
+    },
+    {
+      "name": "SciCode (Coding)",
+      "value": 83.65
+    },
+    {
+      "name": "Math 500 (Competition Math)",
+      "value": 10.36
+    },
+    {
+      "name": "GPQA Diamond (Scientific Reasoning)",
+      "value": 84.14
+    }
+  ],
+  "environment": {
+    "energy": [
+      {
+        "name": "0.0424–3.52",
+        "value": 31849
+      },
+      {
+        "name": "3.52–6.99",
+        "value": 12674
+      },
+      {
+        "name": "6.99–10.5",
+        "value": 5461
+      },
+      {
+        "name": "10.5–13.9",
+        "value": 4096
+      },
+      {
+        "name": "13.9–17.4",
+        "value": 1827
+      },
+      {
+        "name": "17.4–20.9",
+        "value": 1099
+      },
+      {
+        "name": "20.9–24.4",
+        "value": 1067
+      },
+      {
+        "name": "24.4–27.8",
+        "value": 590
+      },
+      {
+        "name": "27.8–31.3",
+        "value": 397
+      },
+      {
+        "name": "31.3–34.8",
+        "value": 195
+      },
+      {
+        "name": "34.8–38.3",
+        "value": 286
+      },
+      {
+        "name": "38.3–41.8",
+        "value": 190
+      },
+      {
+        "name": "41.8–45.2",
+        "value": 65
+      },
+      {
+        "name": "45.2–48.7",
+        "value": 67
+      },
+      {
+        "name": "48.7–52.2",
+        "value": 31
+      },
+      {
+        "name": "52.2–55.7",
+        "value": 18
+      },
+      {
+        "name": "55.7–59.1",
+        "value": 5
+      },
+      {
+        "name": "59.1–62.6",
+        "value": 4
+      }
+    ],
+    "carbon": [
+      {
+        "name": "0.0129–1.45",
+        "value": 35434
+      },
+      {
+        "name": "1.45–2.88",
+        "value": 12165
+      },
+      {
+        "name": "2.88–4.32",
+        "value": 5013
+      },
+      {
+        "name": "4.32–5.75",
+        "value": 2567
+      },
+      {
+        "name": "5.75–7.18",
+        "value": 1348
+      },
+      {
+        "name": "7.18–8.62",
+        "value": 1034
+      },
+      {
+        "name": "8.62–10.1",
+        "value": 564
+      },
+      {
+        "name": "10.1–11.5",
+        "value": 342
+      },
+      {
+        "name": "11.5–12.9",
+        "value": 500
+      },
+      {
+        "name": "12.9–14.4",
+        "value": 324
+      },
+      {
+        "name": "14.4–15.8",
+        "value": 199
+      },
+      {
+        "name": "15.8–17.2",
+        "value": 163
+      },
+      {
+        "name": "17.2–18.7",
+        "value": 165
+      },
+      {
+        "name": "18.7–20.1",
+        "value": 42
+      },
+      {
+        "name": "20.1–21.5",
+        "value": 26
+      },
+      {
+        "name": "21.5–23",
+        "value": 6
+      },
+      {
+        "name": "23–24.4",
+        "value": 8
+      },
+      {
+        "name": "24.4–25.8",
+        "value": 21
+      }
+    ],
+    "water": [
+      {
+        "name": "0.14–16.8",
+        "value": 33169
+      },
+      {
+        "name": "16.8–33.4",
+        "value": 11872
+      },
+      {
+        "name": "33.4–50.1",
+        "value": 5238
+      },
+      {
+        "name": "50.1–66.7",
+        "value": 3841
+      },
+      {
+        "name": "66.7–83.3",
+        "value": 1194
+      },
+      {
+        "name": "83.3–100",
+        "value": 1430
+      },
+      {
+        "name": "100–117",
+        "value": 766
+      },
+      {
+        "name": "117–133",
+        "value": 842
+      },
+      {
+        "name": "133–150",
+        "value": 238
+      },
+      {
+        "name": "150–167",
+        "value": 319
+      },
+      {
+        "name": "167–183",
+        "value": 459
+      },
+      {
+        "name": "183–200",
+        "value": 181
+      },
+      {
+        "name": "200–216",
+        "value": 221
+      },
+      {
+        "name": "216–233",
+        "value": 48
+      },
+      {
+        "name": "233–250",
+        "value": 56
+      },
+      {
+        "name": "250–266",
+        "value": 18
+      },
+      {
+        "name": "266–283",
+        "value": 8
+      },
+      {
+        "name": "283–300",
+        "value": 21
+      }
+    ]
+  },
+  "correlation": {
+    "columns": [
+      "Query Length",
+      "Artificial Analysis Intelligence Index",
+      "IFBench (Instruction Following)",
+      "MMLU-Pro (Reasoning & Knowledge)",
+      "AA-LCR (Long Context Reasoning)",
+      "AA-OmniscienceAccuracy",
+      "AA-OmniscienceNon-HallucinationRate",
+      "GDPval-AA",
+      "HumanEval (Coding)",
+      "LiveCodeBench (Coding)",
+      "SciCode (Coding)",
+      "Math 500 (Competition Math)",
+      "GPQA Diamond (Scientific Reasoning)",
+      "First AnswerToken (s)",
+      "MedianFirst Chunk (s)",
+      "MedianTokens/s",
+      "P95First Chunk (s)",
+      "P5Tokens/s",
+      "Mean Combined Energy (Wh)",
+      "Mean Combined Carbon (gCO2e)",
+      "Mean Combined Water (Site & Source, mL)"
+    ],
+    "index": [
+      "Query Length",
+      "Artificial Analysis Intelligence Index",
+      "IFBench (Instruction Following)",
+      "MMLU-Pro (Reasoning & Knowledge)",
+      "AA-LCR (Long Context Reasoning)",
+      "AA-OmniscienceAccuracy",
+      "AA-OmniscienceNon-HallucinationRate",
+      "GDPval-AA",
+      "HumanEval (Coding)",
+      "LiveCodeBench (Coding)",
+      "SciCode (Coding)",
+      "Math 500 (Competition Math)",
+      "GPQA Diamond (Scientific Reasoning)",
+      "First AnswerToken (s)",
+      "MedianFirst Chunk (s)",
+      "MedianTokens/s",
+      "P95First Chunk (s)",
+      "P5Tokens/s",
+      "Mean Combined Energy (Wh)",
+      "Mean Combined Carbon (gCO2e)",
+      "Mean Combined Water (Site & Source, mL)"
+    ],
+    "data": [
+      [
+        1.0,
+        -0.1455590214,
+        0.0180691334,
+        0.0358787269,
+        0.0108071778,
+        0.0033490049,
+        0.0257338524,
+        -0.030494285,
+        0.0274107327,
+        0.0212648224,
+        0.0226665644,
+        0.0350979362,
+        0.0285145143,
+        0.1302196018,
+        0.1315834251,
+        -0.1096578087,
+        0.112123107,
+        -0.0781860122,
+        0.3112620477,
+        0.2512653416,
+        0.2810354589
+      ],
+      [
+        -0.1455590214,
+        1.0,
+        0.6600891511,
+        0.817172859,
+        0.7331381923,
+        0.7175192645,
+        0.1783331055,
+        0.8721119167,
+        0.8384889958,
+        0.7444452529,
+        0.6972495727,
+        0.8844716887,
+        0.7581514461,
+        0.4197040318,
+        0.3347801642,
+        -0.1391838428,
+        0.3206471288,
+        -0.1408697325,
+        0.3092134827,
+        0.3097175303,
+        0.2631560283
+      ],
+      [
+        0.0180691334,
+        0.6600891511,
+        1.0,
+        0.6849323177,
+        0.7782822502,
+        0.5994348822,
+        0.0513592965,
+        0.707858889,
+        null,
+        0.8563716538,
+        0.7014433222,
+        null,
+        0.7927972474,
+        0.594200922,
+        0.578458304,
+        0.0176083103,
+        0.6433165462,
+        -0.0282367256,
+        0.3993594299,
+        0.3608647986,
+        0.3466460136
+      ],
+      [
+        0.0358787269,
+        0.817172859,
+        0.6849323177,
+        1.0,
+        0.7226841196,
+        null,
+        null,
+        null,
+        null,
+        0.810238648,
+        0.9342833716,
+        null,
+        0.9177709009,
+        0.4138380866,
+        0.3180771345,
+        0.1139523757,
+        0.3257424122,
+        0.0620380559,
+        0.339523249,
+        0.3061814231,
+        0.2935476217
+      ],
+      [
+        0.0108071778,
+        0.7331381923,
+        0.7782822502,
+        0.7226841196,
+        1.0,
+        0.7062255922,
+        0.0570795421,
+        0.7832982531,
+        0.6711547745,
+        0.8583704439,
+        0.7828034477,
+        0.7788154447,
+        0.8750813559,
+        0.4534565463,
+        0.4094017068,
+        0.0228969687,
+        0.4522820226,
+        0.0018898185,
+        0.3399105288,
+        0.3267421221,
+        0.2869982697
+      ],
+      [
+        0.0033490049,
+        0.7175192645,
+        0.5994348822,
+        null,
+        0.7062255922,
+        1.0,
+        -0.3177587424,
+        0.5834248685,
+        null,
+        0.6592834625,
+        0.6667320976,
+        null,
+        0.7367765063,
+        0.3258069023,
+        0.3496910355,
+        -0.1998821162,
+        0.3509746849,
+        -0.2074292522,
+        0.450134819,
+        0.413598016,
+        0.3759045899
+      ],
+      [
+        0.0257338524,
+        0.1783331055,
+        0.0513592965,
+        null,
+        0.0570795421,
+        -0.3177587424,
+        1.0,
+        0.0764935256,
+        null,
+        0.0395264864,
+        0.0735263844,
+        null,
+        0.0160500486,
+        0.1128072882,
+        0.0299228958,
+        0.0302504512,
+        0.0494615592,
+        0.0338938441,
+        0.0288580449,
+        -0.0216276582,
+        0.0350200163
+      ],
+      [
+        -0.030494285,
+        0.8721119167,
+        0.707858889,
+        null,
+        0.7832982531,
+        0.5834248685,
+        0.0764935256,
+        1.0,
+        null,
+        0.699900329,
+        0.6440622336,
+        null,
+        0.6825126465,
+        0.4070232299,
+        0.4252305996,
+        -0.3200678167,
+        0.503304808,
+        -0.2708301812,
+        0.4190879745,
+        0.4220514077,
+        0.4098033308
+      ],
+      [
+        0.0274107327,
+        0.8384889958,
+        null,
+        null,
+        0.6711547745,
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        null,
+        0.9261044763,
+        null,
+        0.3449298637,
+        0.3028801631,
+        0.0919623913,
+        0.285494528,
+        -0.0860960479,
+        0.2987435905,
+        0.2653488125,
+        0.2568926309
+      ],
+      [
+        0.0212648224,
+        0.7444452529,
+        0.8563716538,
+        0.810238648,
+        0.8583704439,
+        0.6592834625,
+        0.0395264864,
+        0.699900329,
+        null,
+        1.0,
+        0.8701931411,
+        null,
+        0.9366114306,
+        0.5685430434,
+        0.5272947797,
+        0.0952379627,
+        0.565087505,
+        0.0826699477,
+        0.327387977,
+        0.3362736098,
+        0.2892465257
+      ],
+      [
+        0.0226665644,
+        0.6972495727,
+        0.7014433222,
+        0.9342833716,
+        0.7828034477,
+        0.6667320976,
+        0.0735263844,
+        0.6440622336,
+        null,
+        0.8701931411,
+        1.0,
+        null,
+        0.9227105965,
+        0.3684962313,
+        0.3171144732,
+        0.0091930759,
+        0.3579951322,
+        -0.0145345798,
+        0.313097967,
+        0.2916226595,
+        0.2662775268
+      ],
+      [
+        0.0350979362,
+        0.8844716887,
+        null,
+        null,
+        0.7788154447,
+        null,
+        null,
+        null,
+        0.9261044763,
+        null,
+        null,
+        1.0,
+        null,
+        0.4616229973,
+        0.3711352785,
+        0.2016187183,
+        0.3476171255,
+        0.0512572564,
+        0.2545580378,
+        0.2260201918,
+        0.222153624
+      ],
+      [
+        0.0285145143,
+        0.7581514461,
+        0.7927972474,
+        0.9177709009,
+        0.8750813559,
+        0.7367765063,
+        0.0160500486,
+        0.6825126465,
+        null,
+        0.9366114306,
+        0.9227105965,
+        null,
+        1.0,
+        0.4615709897,
+        0.4132484172,
+        0.0071673769,
+        0.4477740089,
+        -0.001091249,
+        0.375484741,
+        0.3733371766,
+        0.3345454988
+      ],
+      [
+        0.1302196018,
+        0.4197040318,
+        0.594200922,
+        0.4138380866,
+        0.4534565463,
+        0.3258069023,
+        0.1128072882,
+        0.4070232299,
+        0.3449298637,
+        0.5685430434,
+        0.3684962313,
+        0.4616229973,
+        0.4615709897,
+        1.0,
+        0.9617604495,
+        -0.067806747,
+        0.8761924963,
+        -0.0603778245,
+        0.7041160418,
+        0.6589930864,
+        0.6578026257
+      ],
+      [
+        0.1315834251,
+        0.3347801642,
+        0.578458304,
+        0.3180771345,
+        0.4094017068,
+        0.3496910355,
+        0.0299228958,
+        0.4252305996,
+        0.3028801631,
+        0.5272947797,
+        0.3171144732,
+        0.3711352785,
+        0.4132484172,
+        0.9617604495,
+        1.0,
+        -0.0432105559,
+        0.915188441,
+        -0.0411144311,
+        0.7208213495,
+        0.6768458912,
+        0.6741993449
+      ],
+      [
+        -0.1096578087,
+        -0.1391838428,
+        0.0176083103,
+        0.1139523757,
+        0.0228969687,
+        -0.1998821162,
+        0.0302504512,
+        -0.3200678167,
+        0.0919623913,
+        0.0952379627,
+        0.0091930759,
+        0.2016187183,
+        0.0071673769,
+        -0.067806747,
+        -0.0432105559,
+        1.0,
+        -0.0199668551,
+        0.9133367633,
+        -0.4008352368,
+        -0.3957256918,
+        -0.4050218005
+      ],
+      [
+        0.112123107,
+        0.3206471288,
+        0.6433165462,
+        0.3257424122,
+        0.4522820226,
+        0.3509746849,
+        0.0494615592,
+        0.503304808,
+        0.285494528,
+        0.565087505,
+        0.3579951322,
+        0.3476171255,
+        0.4477740089,
+        0.8761924963,
+        0.915188441,
+        -0.0199668551,
+        1.0,
+        -0.0480840143,
+        0.6694287409,
+        0.6376680272,
+        0.6310805573
+      ],
+      [
+        -0.0781860122,
+        -0.1408697325,
+        -0.0282367256,
+        0.0620380559,
+        0.0018898185,
+        -0.2074292522,
+        0.0338938441,
+        -0.2708301812,
+        -0.0860960479,
+        0.0826699477,
+        -0.0145345798,
+        0.0512572564,
+        -0.001091249,
+        -0.0603778245,
+        -0.0411144311,
+        0.9133367633,
+        -0.0480840143,
+        1.0,
+        -0.3900306153,
+        -0.3829195696,
+        -0.3854294164
+      ],
+      [
+        0.3112620477,
+        0.3092134827,
+        0.3993594299,
+        0.339523249,
+        0.3399105288,
+        0.450134819,
+        0.0288580449,
+        0.4190879745,
+        0.2987435905,
+        0.327387977,
+        0.313097967,
+        0.2545580378,
+        0.375484741,
+        0.7041160418,
+        0.7208213495,
+        -0.4008352368,
+        0.6694287409,
+        -0.3900306153,
+        1.0,
+        0.9511351186,
+        0.9666824204
+      ],
+      [
+        0.2512653416,
+        0.3097175303,
+        0.3608647986,
+        0.3061814231,
+        0.3267421221,
+        0.413598016,
+        -0.0216276582,
+        0.4220514077,
+        0.2653488125,
+        0.3362736098,
+        0.2916226595,
+        0.2260201918,
+        0.3733371766,
+        0.6589930864,
+        0.6768458912,
+        -0.3957256918,
+        0.6376680272,
+        -0.3829195696,
+        0.9511351186,
+        1.0,
+        0.9753311599
+      ],
+      [
+        0.2810354589,
+        0.2631560283,
+        0.3466460136,
+        0.2935476217,
+        0.2869982697,
+        0.3759045899,
+        0.0350200163,
+        0.4098033308,
+        0.2568926309,
+        0.2892465257,
+        0.2662775268,
+        0.222153624,
+        0.3345454988,
+        0.6578026257,
+        0.6741993449,
+        -0.4050218005,
+        0.6310805573,
+        -0.3854294164,
+        0.9666824204,
+        0.9753311599,
+        1.0
+      ]
+    ]
+  },
+  "points": [
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 0.42,
+      "energy": 0.8276322713,
+      "carbon": 0.2482896814,
+      "water": 4.3681560089
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 31.25,
+      "energy": 3.18632467,
+      "carbon": 0.7360409988,
+      "water": 4.3819272296
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 13.56,
+      "energy": 0.5466908869,
+      "carbon": 0.1640072661,
+      "water": 2.8853769547
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 76.33,
+      "energy": 21.3113754656,
+      "carbon": 7.2458676583,
+      "water": 98.412887418
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 18.71,
+      "energy": 4.8379837798,
+      "carbon": 1.6449144851,
+      "water": 22.3411179547
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.81,
+      "energy": 1.5831931453,
+      "carbon": 0.5382856694,
+      "water": 7.3109597746
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 33.0,
+      "latency": 67.45,
+      "energy": 17.8098618249,
+      "carbon": 10.6859170949,
+      "water": 123.9723446359
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.44,
+      "energy": 0.050088777,
+      "carbon": 0.015026633,
+      "water": 0.264363293
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 138.5,
+      "energy": 32.1006478349,
+      "carbon": 10.9142202639,
+      "water": 148.2362058949
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 1.13,
+      "energy": 1.6971921646,
+      "carbon": 0.598769396,
+      "water": 5.7871828253
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 110.31,
+      "energy": 13.277507934,
+      "carbon": 4.5143526975,
+      "water": 61.3136348522
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 24.7,
+      "energy": 6.5153880938,
+      "carbon": 2.2152319519,
+      "water": 30.0871314474
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 40.4,
+      "energy": 18.8535721775,
+      "carbon": 6.41021454,
+      "water": 87.0631029482
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 19.12,
+      "energy": 2.1293902453,
+      "carbon": 0.8198152444,
+      "water": 7.2015978096
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 26.96,
+      "energy": 16.1358658822,
+      "carbon": 5.4861944,
+      "water": 74.51312352
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 24.5,
+      "energy": 8.5983981261,
+      "carbon": 2.9234553629,
+      "water": 39.7061742
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.82,
+      "energy": 3.822952147,
+      "carbon": 1.2998037301,
+      "water": 17.6538468801
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.92,
+      "energy": 0.3272342575,
+      "carbon": 0.098170277,
+      "water": 1.7271079654
+    },
+    {
+      "Model": "Mistral Large 2 (Nov)",
+      "quality": 27.0,
+      "latency": 0.38,
+      "energy": 1.5505643501,
+      "carbon": 0.5470391027,
+      "water": 5.2872029248
+    },
+    {
+      "Model": "Claude 3.5 Haiku",
+      "quality": 19.0,
+      "latency": 0.53,
+      "energy": 0.9786943098,
+      "carbon": 0.2936082929,
+      "water": 5.1654455466
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 9.0,
+      "latency": 0.57,
+      "energy": 0.2010420831,
+      "carbon": 0.060312625,
+      "water": 1.0610789522
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 32.93,
+      "energy": 15.214481716,
+      "carbon": 4.5643445148,
+      "water": 80.3004329726
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.55,
+      "energy": 0.4370660704,
+      "carbon": 0.1311198211,
+      "water": 2.3067887127
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.26,
+      "energy": 4.8438390334,
+      "carbon": 1.6469052714,
+      "water": 22.3681566793
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.17,
+      "energy": 4.9452704253,
+      "carbon": 1.6813919446,
+      "water": 22.8365523569
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.91,
+      "energy": 9.7901308574,
+      "carbon": 2.9370392572,
+      "water": 51.6712801255
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 11.9,
+      "energy": 1.4929043995,
+      "carbon": 0.574768194,
+      "water": 5.049002679
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 37.38,
+      "energy": 10.8906938764,
+      "carbon": 3.702835918,
+      "water": 50.291668508
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 0.59,
+      "energy": 0.4069744705,
+      "carbon": 0.1220923412,
+      "water": 2.147968416
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.94,
+      "energy": 1.5887459325,
+      "carbon": 0.5401736171,
+      "water": 7.3366017526
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 23.0,
+      "latency": 0.33,
+      "energy": 0.956583732,
+      "carbon": 0.2869751196,
+      "water": 5.0487482438
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 0.42,
+      "energy": 5.4464560522,
+      "carbon": 2.0968855801,
+      "water": 18.4199143684
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.77,
+      "energy": 3.651102316,
+      "carbon": 1.2413747875,
+      "water": 16.8602689094
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 26.46,
+      "energy": 5.1643136349,
+      "carbon": 1.7558666359,
+      "water": 23.8480626067
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 22.17,
+      "energy": 6.8144978202,
+      "carbon": 2.0443493461,
+      "water": 35.9662021797
+    },
+    {
+      "Model": "DeepSeek R1 (DeepSeek) [128k]",
+      "quality": 66.0,
+      "latency": 72.44,
+      "energy": 24.7122001562,
+      "carbon": 14.8273200937,
+      "water": 172.0187065233
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 1.41,
+      "energy": 5.7439783412,
+      "carbon": 2.2114316613,
+      "water": 19.42613475
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 9.83,
+      "energy": 13.1798127185,
+      "carbon": 3.953943816,
+      "water": 69.5616641794
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.92,
+      "energy": 0.3272342575,
+      "carbon": 0.098170277,
+      "water": 1.7271079654
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 29.29,
+      "energy": 11.222232018,
+      "carbon": 3.8155588861,
+      "water": 51.8226642829
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 40.66,
+      "energy": 6.741910749,
+      "carbon": 2.2922496547,
+      "water": 31.133180709
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 8.46,
+      "energy": 2.8529056884,
+      "carbon": 0.9699879341,
+      "water": 13.17431091
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 31.23,
+      "energy": 5.1348220058,
+      "carbon": 1.745839482,
+      "water": 23.71187448
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 0.79,
+      "energy": 0.9748327831,
+      "carbon": 0.3314431463,
+      "water": 4.5016385305
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.02,
+      "energy": 2.0863376744,
+      "carbon": 0.7093548093,
+      "water": 9.6344093321
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 27.0,
+      "latency": 0.41,
+      "energy": 0.523350006,
+      "carbon": 0.1846378821,
+      "water": 1.784548756
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.81,
+      "energy": 0.2347453861,
+      "carbon": 0.070423616,
+      "water": 1.2389614377
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 9.65,
+      "energy": 0.7488265397,
+      "carbon": 0.2882982178,
+      "water": 2.5325313573
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.27,
+      "energy": 17.0302115368,
+      "carbon": 5.109063461,
+      "water": 89.8836638373
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.61,
+      "energy": 0.5473501505,
+      "carbon": 0.1860990512,
+      "water": 2.527584802
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 27.41,
+      "energy": 10.1038863416,
+      "carbon": 3.0311659025,
+      "water": 53.3272485438
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.4,
+      "energy": 0.5202734127,
+      "carbon": 0.17689296,
+      "water": 2.4025482952
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 0.92,
+      "energy": 2.2026206489,
+      "carbon": 0.7488910206,
+      "water": 10.1713874966
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 0.65,
+      "energy": 3.6631393457,
+      "carbon": 1.0989418037,
+      "water": 19.333663873
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 19.14,
+      "energy": 3.4542639352,
+      "carbon": 1.0362791806,
+      "water": 18.2312414432
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 113.31,
+      "energy": 7.2658765108,
+      "carbon": 2.4703980137,
+      "water": 33.5527797445
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.02,
+      "energy": 3.3805196047,
+      "carbon": 1.1493766656,
+      "water": 15.610756603
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 1.09,
+      "energy": 1.3790526826,
+      "carbon": 0.530935283,
+      "water": 4.5507286891
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 1.58,
+      "energy": 0.7738457277,
+      "carbon": 0.2631075474,
+      "water": 3.5735090209
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 33.0,
+      "latency": 11.01,
+      "energy": 0.9030220035,
+      "carbon": 0.3476634714,
+      "water": 3.0540204159
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 60.0,
+      "latency": 34.0,
+      "energy": 2.7235114035,
+      "carbon": 0.629131134,
+      "water": 3.7454528383
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.26,
+      "energy": 0.046712645,
+      "carbon": 0.017984368,
+      "water": 0.154146812
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 63.0,
+      "latency": 26.41,
+      "energy": 1.1620694355,
+      "carbon": 0.3486208306,
+      "water": 6.1332801575
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 77.43,
+      "energy": 25.92553204,
+      "carbon": 8.8146808939,
+      "water": 119.7204033179
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 25.96,
+      "energy": 3.4707772698,
+      "carbon": 1.1800642717,
+      "water": 16.0275536064
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 51.0,
+      "latency": 17.97,
+      "energy": 1.5352765188,
+      "carbon": 0.3546488759,
+      "water": 2.1113573411
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 46.22,
+      "energy": 11.2184033766,
+      "carbon": 3.814257148,
+      "water": 51.8049841639
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.64,
+      "energy": 0.1663718653,
+      "carbon": 0.04991156,
+      "water": 0.8780931922
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 65.01,
+      "energy": 5.3546878445,
+      "carbon": 1.2369328921,
+      "water": 7.3639239255
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.81,
+      "energy": 0.2347453861,
+      "carbon": 0.070423616,
+      "water": 1.2389614377
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.87,
+      "energy": 1.5762312279,
+      "carbon": 0.5359186175,
+      "water": 7.278810634
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.43,
+      "energy": 8.1550171688,
+      "carbon": 4.8930103013,
+      "water": 56.7661113209
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 0.67,
+      "energy": 0.7883874163,
+      "carbon": 0.2365162249,
+      "water": 4.1610257952
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 0.67,
+      "energy": 3.6780779586,
+      "carbon": 1.1034233876,
+      "water": 19.4125082995
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 14.72,
+      "energy": 5.6513625472,
+      "carbon": 1.6954087642,
+      "water": 29.8272966441
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 60.0,
+      "latency": 56.7,
+      "energy": 7.9178891436,
+      "carbon": 2.7934312899,
+      "water": 26.9988708527
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.85,
+      "energy": 3.6887769799,
+      "carbon": 1.2541841732,
+      "water": 17.0342451251
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.7,
+      "energy": 0.4512822963,
+      "carbon": 0.153435981,
+      "water": 2.0839571754
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 46.12,
+      "energy": 15.8612138561,
+      "carbon": 9.5167283136,
+      "water": 110.4080362805
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 56.3,
+      "energy": 3.4310550659,
+      "carbon": 1.166558722,
+      "water": 15.8441221437
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.29,
+      "energy": 0.18500128,
+      "carbon": 0.055500384,
+      "water": 0.976417281
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 53.19,
+      "energy": 21.2127997671,
+      "carbon": 7.2123519208,
+      "water": 97.9576789246
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 62.0,
+      "latency": 93.3,
+      "energy": 12.6886222176,
+      "carbon": 4.4765459184,
+      "water": 43.2663891016
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 27.45,
+      "energy": 15.9581119943,
+      "carbon": 5.425758078,
+      "water": 73.6922814594
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.56,
+      "energy": 0.067407264,
+      "carbon": 0.025951796,
+      "water": 0.2224368744
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 25.52,
+      "energy": 5.3541095507,
+      "carbon": 1.8203972472,
+      "water": 24.72451303
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 55.0,
+      "latency": 34.17,
+      "energy": 5.6090521287,
+      "carbon": 1.6827156386,
+      "water": 29.6039867089
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.12,
+      "energy": 0.8051633303,
+      "carbon": 0.2737555323,
+      "water": 3.718129236
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 17.0,
+      "latency": 1.03,
+      "energy": 3.3734493207,
+      "carbon": 1.146972769,
+      "water": 15.5781070416
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 29.91,
+      "energy": 3.154878659,
+      "carbon": 0.7287769702,
+      "water": 4.3386817521
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.46,
+      "energy": 0.054063357,
+      "carbon": 0.020814392,
+      "water": 0.1784033872
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.39,
+      "energy": 4.6853905885,
+      "carbon": 1.5930328001,
+      "water": 21.636464396
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 11.19,
+      "energy": 0.3297025849,
+      "carbon": 0.1269354952,
+      "water": 1.1150541422
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 0.56,
+      "energy": 0.1107025024,
+      "carbon": 0.033210751,
+      "water": 0.5842761549
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 18.37,
+      "energy": 3.1543296161,
+      "carbon": 1.0724720695,
+      "water": 14.56624355
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 23.61,
+      "energy": 3.4708209325,
+      "carbon": 1.336266059,
+      "water": 11.7383163938
+    },
+    {
+      "Model": "o3",
+      "quality": 65.0,
+      "latency": 16.82,
+      "energy": 4.6792155343,
+      "carbon": 1.590933282,
+      "water": 21.6079488782
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 20.18,
+      "energy": 8.255420314,
+      "carbon": 2.8068429067,
+      "water": 38.1223516641
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 6.0,
+      "latency": 0.95,
+      "energy": 0.1199087008,
+      "carbon": 0.03597261,
+      "water": 0.6328655007
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 6.0,
+      "latency": 0.78,
+      "energy": 0.1220780661,
+      "carbon": 0.03662342,
+      "water": 0.644315183
+    },
+    {
+      "Model": "Claude 3 Haiku",
+      "quality": 12.0,
+      "latency": 1.14,
+      "energy": 2.5935820196,
+      "carbon": 0.7780746059,
+      "water": 13.688652891
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 31.92,
+      "energy": 13.730076832,
+      "carbon": 4.6682261229,
+      "water": 63.4035333706
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 27.64,
+      "energy": 15.9966228832,
+      "carbon": 5.4388517803,
+      "water": 73.8701192427
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 0.9,
+      "energy": 2.4839256931,
+      "carbon": 0.8445347356,
+      "water": 11.470414004
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 28.82,
+      "energy": 2.9452856643,
+      "carbon": 0.6803609885,
+      "water": 4.0504433127
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 70.36,
+      "energy": 11.1064622293,
+      "carbon": 3.3319386688,
+      "water": 58.61873854
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.69,
+      "energy": 0.2149387474,
+      "carbon": 0.073079174,
+      "water": 0.9925564298
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 64.0,
+      "latency": 43.94,
+      "energy": 6.017341535,
+      "carbon": 2.1229180934,
+      "water": 20.5182750131
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 1.2,
+      "energy": 1.3049377169,
+      "carbon": 0.3914813151,
+      "water": 6.8873239081
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.8,
+      "energy": 0.6190121535,
+      "carbon": 0.2104641322,
+      "water": 2.8585096943
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.04,
+      "energy": 17.0013531054,
+      "carbon": 5.1004059316,
+      "water": 89.7313520743
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 34.43,
+      "energy": 1.301574553,
+      "carbon": 0.3904723659,
+      "water": 6.869573483
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 0.93,
+      "energy": 1.7958240987,
+      "carbon": 0.6105801936,
+      "water": 8.2928591417
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 39.0,
+      "latency": 9.2,
+      "energy": 2.6084150016,
+      "carbon": 0.8868611006,
+      "water": 12.0452878468
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.38,
+      "energy": 0.2402490986,
+      "carbon": 0.07207473,
+      "water": 1.2680094531
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 43.0,
+      "latency": 0.98,
+      "energy": 9.606098795,
+      "carbon": 3.3890316549,
+      "water": 32.7554245911
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 45.0,
+      "latency": 1.23,
+      "energy": 9.2004332049,
+      "carbon": 3.5421667839,
+      "water": 31.1158650991
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 8.9,
+      "energy": 5.7656311197,
+      "carbon": 1.7296893359,
+      "water": 30.4303941411
+    },
+    {
+      "Model": "DeepSeek R1 (DeepSeek) [128k]",
+      "quality": 57.0,
+      "latency": 74.4,
+      "energy": 25.6967380012,
+      "carbon": 15.4180428007,
+      "water": 178.8719581784
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 98.26,
+      "energy": 13.8340423976,
+      "carbon": 4.7035744152,
+      "water": 63.8836315003
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.215580145,
+      "water": 2.927995041
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 24.91,
+      "energy": 2.9803106561,
+      "carbon": 1.1474196026,
+      "water": 10.0794106389
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 68.0,
+      "latency": 54.23,
+      "energy": 11.9394932625,
+      "carbon": 4.0594277092,
+      "water": 55.1348742442
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 1.04,
+      "energy": 0.3799680641,
+      "carbon": 0.1139904192,
+      "water": 2.0054314459
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.215580145,
+      "water": 2.927995041
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 55.0,
+      "latency": 36.94,
+      "energy": 6.2232778899,
+      "carbon": 1.866983367,
+      "water": 32.8458056208
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 49.0,
+      "latency": 70.75,
+      "energy": 4.8632512877,
+      "carbon": 1.6535054378,
+      "water": 22.4577996965
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 28.0,
+      "latency": 2.09,
+      "energy": 5.4327813303,
+      "carbon": 2.0916208122,
+      "water": 17.9276065184
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 36.0,
+      "latency": 0.63,
+      "energy": 0.1316995788,
+      "carbon": 0.050704338,
+      "water": 0.4345947468
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 13.0,
+      "latency": 0.51,
+      "energy": 0.1725247173,
+      "carbon": 0.051757415,
+      "water": 0.9105672975
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 0.61,
+      "energy": 1.637493772,
+      "carbon": 0.5567478825,
+      "water": 7.5617123114
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 9.0,
+      "latency": 0.69,
+      "energy": 0.5883652279,
+      "carbon": 0.176509568,
+      "water": 3.1053297399
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 46.0,
+      "latency": 3.04,
+      "energy": 15.4814674719,
+      "carbon": 9.288880483,
+      "water": 107.7646665518
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 66.0,
+      "latency": 68.81,
+      "energy": 23.5222942697,
+      "carbon": 14.1133765618,
+      "water": 163.7359122
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 14.98,
+      "energy": 4.1897695982,
+      "carbon": 1.2569308795,
+      "water": 22.113162911
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 1.25,
+      "energy": 1.2102676428,
+      "carbon": 0.4114909985,
+      "water": 5.5888430789
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 43.24,
+      "energy": 3.3472323765,
+      "carbon": 1.138059008,
+      "water": 15.4570409387
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.64,
+      "energy": 0.1663718653,
+      "carbon": 0.04991156,
+      "water": 0.878093192
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 1.3,
+      "energy": 2.5118553029,
+      "carbon": 0.854030803,
+      "water": 11.5993889522
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 52.0,
+      "latency": 30.7,
+      "energy": 7.5043113888,
+      "carbon": 2.647521058,
+      "water": 25.5886297913
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 62.73,
+      "energy": 17.0262220682,
+      "carbon": 5.7889155032,
+      "water": 78.62466119
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 62.0,
+      "latency": 33.31,
+      "energy": 10.6354706381,
+      "carbon": 3.7521940411,
+      "water": 36.265435523
+    },
+    {
+      "Model": "DeepSeek R1 (DeepSeek) [128k]",
+      "quality": 57.0,
+      "latency": 80.14,
+      "energy": 27.5270859774,
+      "carbon": 16.5162515865,
+      "water": 191.6127942583
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 19.85,
+      "energy": 5.0575171554,
+      "carbon": 1.7195558328,
+      "water": 23.35489172
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 84.63,
+      "energy": 5.3499446949,
+      "carbon": 1.8189811963,
+      "water": 24.7052803234
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 29.29,
+      "energy": 11.222232018,
+      "carbon": 3.8155588861,
+      "water": 51.8226642829
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 145.58,
+      "energy": 33.9259620827,
+      "carbon": 11.5348271081,
+      "water": 156.6652463318
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 36.81,
+      "energy": 1.3629052459,
+      "carbon": 0.4088715738,
+      "water": 7.1932704241
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.49,
+      "energy": 0.1655458842,
+      "carbon": 0.049663765,
+      "water": 0.8737337511
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 65.0,
+      "latency": 8.15,
+      "energy": 10.1032101083,
+      "carbon": 3.8897358917,
+      "water": 34.1690565863
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.91,
+      "energy": 9.7901308574,
+      "carbon": 2.9370392572,
+      "water": 51.6712801255
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 11.35,
+      "energy": 6.3933236878,
+      "carbon": 1.9179971063,
+      "water": 33.7432894429
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 17.0,
+      "latency": 105.76,
+      "energy": 22.7119533428,
+      "carbon": 6.8135860028,
+      "water": 119.8712990113
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 17.0,
+      "latency": 105.76,
+      "energy": 22.7119533428,
+      "carbon": 6.8135860028,
+      "water": 119.8712990113
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 5.95,
+      "energy": 6.2450611752,
+      "carbon": 2.4043485524,
+      "water": 21.1207968945
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.41,
+      "energy": 8.2005966389,
+      "carbon": 4.9203579833,
+      "water": 57.0833846289
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.3,
+      "energy": 17.0880648877,
+      "carbon": 5.1264194663,
+      "water": 90.1890077337
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 13.37,
+      "energy": 1.73115941,
+      "carbon": 0.6664963728,
+      "water": 5.8547811245
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 0.53,
+      "energy": 0.2554669276,
+      "carbon": 0.076640078,
+      "water": 1.3483275528
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 31.98,
+      "energy": 6.2301480886,
+      "carbon": 2.1979962456,
+      "water": 21.24391496
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.94,
+      "energy": 1.7883965095,
+      "carbon": 0.6080548132,
+      "water": 8.2585595958
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 59.92,
+      "energy": 18.9073736178,
+      "carbon": 6.42850703,
+      "water": 87.3115503135
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 42.0,
+      "latency": 0.73,
+      "energy": 2.9217627545,
+      "carbon": 0.9933993365,
+      "water": 13.4922830057
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 66.0,
+      "latency": 60.8,
+      "energy": 20.8450742645,
+      "carbon": 12.5070445587,
+      "water": 145.1000999387
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.92,
+      "energy": 0.3272342575,
+      "carbon": 0.098170277,
+      "water": 1.7271079654
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 5.91,
+      "energy": 10.6074868942,
+      "carbon": 4.0838824543,
+      "water": 35.8745206762
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 52.0,
+      "latency": 9.02,
+      "energy": 2.2833962895,
+      "carbon": 0.7763547384,
+      "water": 10.5443978655
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 24.91,
+      "energy": 2.9803106561,
+      "carbon": 1.1474196026,
+      "water": 10.0794106389
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 60.0,
+      "latency": 40.21,
+      "energy": 3.569665214,
+      "carbon": 0.824592664,
+      "water": 4.9091083998
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.36,
+      "energy": 1.1356744254,
+      "carbon": 0.3861293046,
+      "water": 5.2443822572
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 14.0,
+      "latency": 1.32,
+      "energy": 2.201812146,
+      "carbon": 0.660543644,
+      "water": 11.6209327353
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 5.45,
+      "energy": 1.7628823199,
+      "carbon": 0.5993799888,
+      "water": 8.1407387131
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 27.0,
+      "latency": 0.82,
+      "energy": 7.3522111976,
+      "carbon": 2.5938601105,
+      "water": 25.0699898678
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.22,
+      "energy": 4.387485191,
+      "carbon": 1.491744965,
+      "water": 20.2607798286
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.02,
+      "energy": 2.0863376744,
+      "carbon": 0.7093548093,
+      "water": 9.6344093321
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 9.0,
+      "latency": 0.83,
+      "energy": 0.9762261473,
+      "carbon": 0.2928678442,
+      "water": 5.1524188449
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 27.41,
+      "energy": 10.1038863416,
+      "carbon": 3.0311659025,
+      "water": 53.3272485438
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 15.9,
+      "energy": 4.984305748,
+      "carbon": 1.4952917244,
+      "water": 26.3066410744
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 1.1,
+      "energy": 1.5187698686,
+      "carbon": 0.584726399,
+      "water": 5.0117806959
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 26.22,
+      "energy": 1.9736819853,
+      "carbon": 0.4559205386,
+      "water": 2.7142654092
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 9.0,
+      "latency": 2.81,
+      "energy": 1.4011907309,
+      "carbon": 0.4203572193,
+      "water": 7.3953371837
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 11.52,
+      "energy": 3.6760322355,
+      "carbon": 1.1028096707,
+      "water": 19.4017111884
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.62,
+      "energy": 1.1593827692,
+      "carbon": 0.347814831,
+      "water": 6.1191002155
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 68.0,
+      "latency": 123.28,
+      "energy": 31.1002790879,
+      "carbon": 10.9721784622,
+      "water": 106.0475087926
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 60.0,
+      "latency": 59.15,
+      "energy": 8.9100573458,
+      "carbon": 3.0294194976,
+      "water": 41.1453719574
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 11.75,
+      "energy": 9.9165202559,
+      "carbon": 3.8178602985,
+      "water": 33.5376715055
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 23.0,
+      "latency": 1.08,
+      "energy": 2.5515471364,
+      "carbon": 0.982345647,
+      "water": 8.4198369661
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 52.0,
+      "latency": 1.19,
+      "energy": 8.8396667964,
+      "carbon": 5.3038000778,
+      "water": 61.5318765146
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 18.86,
+      "energy": 11.1994874429,
+      "carbon": 3.3598462329,
+      "water": 59.10971583
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 6.56,
+      "energy": 0.516801765,
+      "carbon": 0.1193812077,
+      "water": 0.7107209593
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 24.33,
+      "energy": 2.1299175112,
+      "carbon": 0.4920109451,
+      "water": 2.9291250911
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 2.46,
+      "energy": 4.7593440874,
+      "carbon": 1.4278032262,
+      "water": 25.1193171097
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 24.65,
+      "energy": 8.5677407759,
+      "carbon": 2.9130318638,
+      "water": 39.5646029401
+    },
+    {
+      "Model": "o3",
+      "quality": 65.0,
+      "latency": 14.4,
+      "energy": 4.2952463349,
+      "carbon": 1.4603837539,
+      "water": 19.8348339678
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 43.5,
+      "energy": 6.7902199139,
+      "carbon": 2.0370659742,
+      "water": 35.8380659458
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 42.0,
+      "latency": 9.76,
+      "energy": 8.061803571,
+      "carbon": 3.1037943748,
+      "water": 27.2650196771
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 1.05,
+      "energy": 1.6419212339,
+      "carbon": 0.5582532195,
+      "water": 7.5821576978
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 23.45,
+      "energy": 2.5377477858,
+      "carbon": 0.5862197385,
+      "water": 3.4899852577
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 11.45,
+      "energy": 4.5177980943,
+      "carbon": 1.3553394283,
+      "water": 23.8444627841
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 2.29,
+      "energy": 0.8421053589,
+      "carbon": 0.286315822,
+      "water": 3.8887222468
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 23.68,
+      "energy": 2.4417590984,
+      "carbon": 0.5640463517,
+      "water": 3.3579787968
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.8,
+      "energy": 0.6190121535,
+      "carbon": 0.2104641322,
+      "water": 2.8585096943
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 1.14,
+      "energy": 2.3962589956,
+      "carbon": 0.8147280585,
+      "water": 11.065581719
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 45.72,
+      "energy": 7.1926561505,
+      "carbon": 2.1577968452,
+      "water": 37.9620820408
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 0.93,
+      "energy": 3.2460951768,
+      "carbon": 1.1036723601,
+      "water": 14.9900037987
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 41.0,
+      "latency": 67.62,
+      "energy": 17.8558700291,
+      "carbon": 10.7135220175,
+      "water": 124.2926023117
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 33.1,
+      "energy": 4.308280389,
+      "carbon": 1.6586879498,
+      "water": 14.5706042757
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.92,
+      "energy": 0.3272342575,
+      "carbon": 0.098170277,
+      "water": 1.7271079654
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.36,
+      "energy": 0.154289258,
+      "carbon": 0.052458348,
+      "water": 0.7124857521
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.94,
+      "energy": 1.7883965095,
+      "carbon": 0.6080548132,
+      "water": 8.2585595958
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 0.53,
+      "energy": 1.4871387615,
+      "carbon": 0.5056271789,
+      "water": 6.8673943522
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 67.0,
+      "latency": 24.53,
+      "energy": 5.8693483136,
+      "carbon": 1.7608044941,
+      "water": 30.9778025732
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 1.46,
+      "energy": 2.8030951967,
+      "carbon": 0.9530523669,
+      "water": 12.9442931761
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 0.5,
+      "energy": 5.7085512173,
+      "carbon": 1.9409074139,
+      "water": 26.3612740141
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 2.91,
+      "energy": 0.9680888245,
+      "carbon": 0.3291502003,
+      "water": 4.4704958929
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 2.39,
+      "energy": 12.2977895414,
+      "carbon": 7.3786737248,
+      "water": 85.6034605029
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 11.35,
+      "energy": 3.9687115872,
+      "carbon": 1.1906134762,
+      "water": 20.9464419982
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 43.0,
+      "latency": 0.52,
+      "energy": 0.60486302,
+      "carbon": 0.2056534267,
+      "water": 2.793171017
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 40.0,
+      "latency": 26.32,
+      "energy": 9.3204918535,
+      "carbon": 2.7961475561,
+      "water": 49.1925748984
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 19.54,
+      "energy": 6.0864071943,
+      "carbon": 1.8259221583,
+      "water": 32.1234164968
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 23.0,
+      "latency": 42.04,
+      "energy": 19.0223428344,
+      "carbon": 5.7067028503,
+      "water": 100.3979231279
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 30.89,
+      "energy": 11.0142941047,
+      "carbon": 3.7448599956,
+      "water": 50.862436705
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 76.71,
+      "energy": 11.5468255507,
+      "carbon": 3.9259206872,
+      "water": 53.3215908465
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.66,
+      "energy": 0.1732983869,
+      "carbon": 0.051989516,
+      "water": 0.914650644
+    },
+    {
+      "Model": "Claude 3.5 Haiku",
+      "quality": 19.0,
+      "latency": 2.68,
+      "energy": 8.1523024069,
+      "carbon": 2.4456907221,
+      "water": 43.0269939665
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 1.16,
+      "energy": 2.3249708459,
+      "carbon": 0.7904900876,
+      "water": 10.7363832275
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 0.55,
+      "energy": 0.8047487336,
+      "carbon": 0.24142462,
+      "water": 4.2473791055
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.39,
+      "energy": 0.119851207,
+      "carbon": 0.035955362,
+      "water": 0.6325620547
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 26.46,
+      "energy": 5.1643136349,
+      "carbon": 1.7558666359,
+      "water": 23.8480626067
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 42.92,
+      "energy": 6.6670725611,
+      "carbon": 2.0001217683,
+      "water": 35.1881071804
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 65.0,
+      "latency": 20.0,
+      "energy": 15.8079573352,
+      "carbon": 6.0860635741,
+      "water": 53.4625117078
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 23.0,
+      "latency": 42.01,
+      "energy": 19.0177979283,
+      "carbon": 5.7053393785,
+      "water": 100.3739355922
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 9.83,
+      "energy": 5.833592673,
+      "carbon": 1.9834215088,
+      "water": 26.93869759
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.92,
+      "energy": 0.3272342575,
+      "carbon": 0.098170277,
+      "water": 1.7271079654
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 17.74,
+      "energy": 5.1451156282,
+      "carbon": 1.5435346885,
+      "water": 27.1553786945
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 101.01,
+      "energy": 6.6552600951,
+      "carbon": 2.2627884323,
+      "water": 30.7330403679
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 22.34,
+      "energy": 3.4193772404,
+      "carbon": 1.3164602376,
+      "water": 11.5643338271
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 29.29,
+      "energy": 11.222232018,
+      "carbon": 3.8155588861,
+      "water": 51.8226642829
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 15.31,
+      "energy": 5.6802547039,
+      "carbon": 1.7040764112,
+      "water": 29.9797864055
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 17.9,
+      "energy": 3.401639542,
+      "carbon": 1.1565574443,
+      "water": 15.7082854566
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 62.0,
+      "latency": 9.94,
+      "energy": 3.0038543867,
+      "carbon": 1.0213104915,
+      "water": 13.8713704359
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 39.0,
+      "latency": 7.87,
+      "energy": 5.0072801681,
+      "carbon": 1.7024752571,
+      "water": 23.1229044903
+    },
+    {
+      "Model": "Claude 4.1 Opus",
+      "quality": 59.0,
+      "latency": 44.63,
+      "energy": 4.9578098439,
+      "carbon": 1.4873429532,
+      "water": 26.1667984812
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 0.5,
+      "energy": 5.7085512173,
+      "carbon": 1.9409074139,
+      "water": 26.3612740141
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 15.59,
+      "energy": 3.3200453877,
+      "carbon": 1.128815432,
+      "water": 15.3314953084
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 21.6,
+      "energy": 1.6787695305,
+      "carbon": 0.6463262692,
+      "water": 5.677598552
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 0.89,
+      "energy": 2.7232852564,
+      "carbon": 0.9259169872,
+      "water": 12.57574227
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 21.18,
+      "energy": 1.5853230903,
+      "carbon": 0.3662096339,
+      "water": 2.1801828554
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 11.45,
+      "energy": 4.5177980943,
+      "carbon": 1.3553394283,
+      "water": 23.8444627841
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 0.92,
+      "energy": 2.1400476502,
+      "carbon": 0.755008811,
+      "water": 7.297256766
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 9.0,
+      "latency": 0.6,
+      "energy": 0.2408317554,
+      "carbon": 0.072249527,
+      "water": 1.2710846542
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 42.0,
+      "latency": 11.69,
+      "energy": 5.5627852889,
+      "carbon": 2.1416723362,
+      "water": 18.8133398469
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 24.91,
+      "energy": 2.9803106561,
+      "carbon": 1.1474196026,
+      "water": 10.0794106389
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 50.3,
+      "energy": 7.9728774497,
+      "carbon": 2.3918632349,
+      "water": 42.0800079294
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 17.39,
+      "energy": 3.0629254365,
+      "carbon": 1.0413946484,
+      "water": 14.144152105
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.87,
+      "energy": 1.5550498297,
+      "carbon": 0.5287169421,
+      "water": 7.180997964
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 2.16,
+      "energy": 1.2651127612,
+      "carbon": 0.3795338284,
+      "water": 6.677131984
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 37.45,
+      "energy": 11.9080056043,
+      "carbon": 4.0487219055,
+      "water": 54.9894687372
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 20.85,
+      "energy": 3.723926566,
+      "carbon": 1.2661350324,
+      "water": 17.1965608913
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 116.41,
+      "energy": 38.6729529008,
+      "carbon": 13.1488039863,
+      "water": 178.5861717884
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 31.25,
+      "energy": 3.18632467,
+      "carbon": 0.7360409988,
+      "water": 4.3819272296
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 42.0,
+      "latency": 0.75,
+      "energy": 2.6026841941,
+      "carbon": 0.9182269837,
+      "water": 8.8747812897
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.44,
+      "energy": 0.3482368968,
+      "carbon": 0.1340712053,
+      "water": 1.149145103
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 1.35,
+      "energy": 1.5901014236,
+      "carbon": 0.4770304271,
+      "water": 8.3923879345
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 32.0,
+      "latency": 1.45,
+      "energy": 5.5033869019,
+      "carbon": 3.3020321411,
+      "water": 38.3084262175
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 42.0,
+      "latency": 11.84,
+      "energy": 14.3293125756,
+      "carbon": 5.5167853416,
+      "water": 48.4617351307
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 15.9,
+      "energy": 4.984305748,
+      "carbon": 1.4952917244,
+      "water": 26.3066410744
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 8.31,
+      "energy": 1.9957017687,
+      "carbon": 0.678538601,
+      "water": 9.2158656678
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 0.86,
+      "energy": 1.5730113879,
+      "carbon": 0.534823872,
+      "water": 7.2639418735
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 60.0,
+      "latency": 25.34,
+      "energy": 3.1926613188,
+      "carbon": 1.0855048484,
+      "water": 14.7432538757
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.215580145,
+      "water": 2.927995041
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 8.3,
+      "energy": 6.4026483636,
+      "carbon": 1.9207945091,
+      "water": 33.7925041
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 37.02,
+      "energy": 4.1588828034,
+      "carbon": 1.247664841,
+      "water": 21.9501456594
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 1.3,
+      "energy": 3.1720216493,
+      "carbon": 1.0784873608,
+      "water": 14.6479428306
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 23.45,
+      "energy": 2.5377477858,
+      "carbon": 0.5862197385,
+      "water": 3.4899852577
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 8.98,
+      "energy": 2.5707491349,
+      "carbon": 0.8740547059,
+      "water": 11.8713522551
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 17.0,
+      "latency": 0.87,
+      "energy": 0.741517588,
+      "carbon": 0.2521159799,
+      "water": 3.4242222904
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 9.72,
+      "energy": 3.2661707358,
+      "carbon": 1.1104980502,
+      "water": 15.0827098623
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 49.0,
+      "latency": 13.06,
+      "energy": 0.8707868811,
+      "carbon": 0.3072136116,
+      "water": 2.9692588664
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 78.31,
+      "energy": 10.5975224549,
+      "carbon": 3.6031576347,
+      "water": 48.9378447651
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 65.01,
+      "energy": 5.3546878445,
+      "carbon": 1.2369328921,
+      "water": 7.3639239255
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 11.72,
+      "energy": 1.3696712267,
+      "carbon": 0.5273234223,
+      "water": 4.6322280886
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.85,
+      "energy": 2.3552065607,
+      "carbon": 1.4131239364,
+      "water": 16.3943146949
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 57.0,
+      "latency": 19.77,
+      "energy": 0.4954777615,
+      "carbon": 0.1907589382,
+      "water": 1.6757057892
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 14.0,
+      "latency": 2.36,
+      "energy": 6.6867356877,
+      "carbon": 2.0060207063,
+      "water": 35.2918870925
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 0.6,
+      "energy": 2.0109635346,
+      "carbon": 0.6837276018,
+      "water": 9.2863423221
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 28.0,
+      "latency": 1.81,
+      "energy": 8.7661575432,
+      "carbon": 2.6298472629,
+      "water": 46.2668567593
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 26.17,
+      "energy": 2.835877059,
+      "carbon": 0.6550876006,
+      "water": 3.8999813867
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.3,
+      "energy": 7.3940088689,
+      "carbon": 4.4364053214,
+      "water": 51.4688224285
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 6.1,
+      "energy": 0.9329005196,
+      "carbon": 0.279870156,
+      "water": 4.9237507423
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 8.1,
+      "energy": 8.5966237805,
+      "carbon": 2.5789871341,
+      "water": 45.37207541
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 14.0,
+      "latency": 0.27,
+      "energy": 0.7407418123,
+      "carbon": 0.2222225437,
+      "water": 3.9095573122
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 3.35,
+      "energy": 0.529097827,
+      "carbon": 0.1587293481,
+      "water": 2.7925226365
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 17.63,
+      "energy": 6.2420072236,
+      "carbon": 1.8726021671,
+      "water": 32.9446570729
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 9.0,
+      "latency": 0.37,
+      "energy": 0.3535438344,
+      "carbon": 0.1060631503,
+      "water": 1.8659671431
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 2.22,
+      "energy": 7.268496806,
+      "carbon": 4.3610980836,
+      "water": 50.5951477827
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 2.32,
+      "energy": 11.7635349529,
+      "carbon": 7.0581209717,
+      "water": 81.884577413
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.04,
+      "energy": 0.9154558351,
+      "carbon": 0.3112549839,
+      "water": 4.227444267
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 51.0,
+      "latency": 2.68,
+      "energy": 0.3931265913,
+      "carbon": 0.090812243,
+      "water": 0.5406392297
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.8,
+      "energy": 0.6190121535,
+      "carbon": 0.2104641322,
+      "water": 2.8585096943
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 27.85,
+      "energy": 4.8803777539,
+      "carbon": 1.6593284363,
+      "water": 22.5368872705
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 0.64,
+      "energy": 3.6587435433,
+      "carbon": 1.097623063,
+      "water": 19.3104632906
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 1.42,
+      "energy": 2.3762416206,
+      "carbon": 0.807922151,
+      "water": 10.9731443408
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 84.83,
+      "energy": 12.6960159818,
+      "carbon": 4.3166454338,
+      "water": 58.6283880873
+    },
+    {
+      "Model": "Llama 3 8B",
+      "quality": 6.0,
+      "latency": 0.57,
+      "energy": 0.3222239169,
+      "carbon": 0.096667175,
+      "water": 1.7006639153
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 1.35,
+      "energy": 1.5901014236,
+      "carbon": 0.4770304271,
+      "water": 8.3923879345
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 0.59,
+      "energy": 0.8551028112,
+      "carbon": 0.2565308434,
+      "water": 4.5131426266
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 6.1,
+      "energy": 0.9329005196,
+      "carbon": 0.279870156,
+      "water": 4.9237507423
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 70.13,
+      "energy": 28.4742538709,
+      "carbon": 17.0845523226,
+      "water": 198.2059180946
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 5.46,
+      "energy": 4.882674734,
+      "carbon": 1.6601094094,
+      "water": 22.5474943944
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 43.24,
+      "energy": 3.3472323765,
+      "carbon": 1.138059008,
+      "water": 15.4570409387
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 39.65,
+      "energy": 3.31417377,
+      "carbon": 1.1268190816,
+      "water": 15.3043810143
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 0.88,
+      "energy": 0.962808214,
+      "carbon": 0.3273547928,
+      "water": 4.4461107891
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 20.81,
+      "energy": 2.4773945191,
+      "carbon": 0.5722781339,
+      "water": 3.4069856735
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 0.59,
+      "energy": 0.8551028112,
+      "carbon": 0.2565308434,
+      "water": 4.5131426266
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 66.84,
+      "energy": 11.3164285584,
+      "carbon": 3.8475857098,
+      "water": 52.2576504499
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 55.0,
+      "latency": 53.01,
+      "energy": 8.3321511545,
+      "carbon": 2.4996453464,
+      "water": 43.976216725
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 18.24,
+      "energy": 1.3504105198,
+      "carbon": 0.5199080501,
+      "water": 4.5670883781
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 42.0,
+      "latency": 0.97,
+      "energy": 1.622970126,
+      "carbon": 0.5518098429,
+      "water": 7.494644189
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 65.0,
+      "latency": 10.5,
+      "energy": 4.717259298,
+      "carbon": 1.8161448297,
+      "water": 15.9537709459
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.58,
+      "energy": 1.029081583,
+      "carbon": 0.3630599825,
+      "water": 3.5090211865
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 5.62,
+      "energy": 5.095828701,
+      "carbon": 1.7325817584,
+      "water": 23.5318089659
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 41.36,
+      "energy": 4.4002345321,
+      "carbon": 1.3200703596,
+      "water": 23.2239746778
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 27.5,
+      "energy": 4.0936479728,
+      "carbon": 1.5760544695,
+      "water": 13.8447174441
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 39.0,
+      "latency": 9.68,
+      "energy": 2.5660396014,
+      "carbon": 0.8724534645,
+      "water": 11.8496043022
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.8,
+      "energy": 0.6190121535,
+      "carbon": 0.2104641322,
+      "water": 2.8585096943
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 36.0,
+      "latency": 0.63,
+      "energy": 0.157961031,
+      "carbon": 0.060814997,
+      "water": 0.5212547749
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.16,
+      "energy": 2.19619689,
+      "carbon": 0.774818263,
+      "water": 7.4887176523
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 45.0,
+      "latency": 0.87,
+      "energy": 9.340421991,
+      "carbon": 3.5960624667,
+      "water": 31.5893071747
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 2.44,
+      "energy": 4.7356531531,
+      "carbon": 1.4206959459,
+      "water": 24.9942788521
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 76.33,
+      "energy": 21.3113754656,
+      "carbon": 7.2458676583,
+      "water": 98.412887418
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 36.0,
+      "latency": 0.42,
+      "energy": 0.045970785,
+      "carbon": 0.013791235,
+      "water": 0.242628963
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 34.0,
+      "latency": 46.02,
+      "energy": 3.6715889158,
+      "carbon": 0.84813704,
+      "water": 5.0492768668
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 39.68,
+      "energy": 4.2488613139,
+      "carbon": 1.2746583942,
+      "water": 22.4250427663
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 29.91,
+      "energy": 3.154878659,
+      "carbon": 0.7287769702,
+      "water": 4.3386817521
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 62.0,
+      "latency": 39.2,
+      "energy": 14.2625268512,
+      "carbon": 5.0318194731,
+      "water": 48.6331790586
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.4,
+      "energy": 0.077412007,
+      "carbon": 0.023223602,
+      "water": 0.4085724253
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 25.72,
+      "energy": 9.0560532271,
+      "carbon": 3.0790580972,
+      "water": 41.8195600808
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 0.51,
+      "energy": 0.1784457619,
+      "carbon": 0.053533729,
+      "water": 0.9418179475
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 14.3,
+      "energy": 0.4151034387,
+      "carbon": 0.1598148239,
+      "water": 1.4038798296
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 22.0,
+      "latency": 0.46,
+      "energy": 1.6265160598,
+      "carbon": 0.5530154603,
+      "water": 7.5110188046
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 1.04,
+      "energy": 0.979353255,
+      "carbon": 0.3329801067,
+      "water": 4.5225134242
+    },
+    {
+      "Model": "Llama 3 70B",
+      "quality": 9.0,
+      "latency": 0.68,
+      "energy": 2.6337281602,
+      "carbon": 0.7901184481,
+      "water": 13.9005399951
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 26.0,
+      "latency": 1.79,
+      "energy": 8.8100680902,
+      "carbon": 3.3918762147,
+      "water": 29.0722973222
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 0.61,
+      "energy": 1.637493772,
+      "carbon": 0.5567478825,
+      "water": 7.5617123114
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 7.56,
+      "energy": 5.9895973202,
+      "carbon": 1.7968791961,
+      "water": 31.6124641722
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 21.49,
+      "energy": 2.3144861068,
+      "carbon": 0.5346462907,
+      "water": 3.182949242
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 8.7,
+      "energy": 3.8333927242,
+      "carbon": 1.1500178173,
+      "water": 20.2322432833
+    },
+    {
+      "Model": "Claude 3.7 Sonnet",
+      "quality": 50.0,
+      "latency": 20.29,
+      "energy": 5.7091075592,
+      "carbon": 1.7127322678,
+      "water": 30.1320687386
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.3,
+      "energy": 17.0880648877,
+      "carbon": 5.1264194663,
+      "water": 90.1890077337
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 5.95,
+      "energy": 6.2450611752,
+      "carbon": 2.4043485524,
+      "water": 21.1207968945
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 0.36,
+      "energy": 4.698347701,
+      "carbon": 1.8088638649,
+      "water": 15.8898119249
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 6.0,
+      "energy": 3.549215741,
+      "carbon": 1.2067333519,
+      "water": 16.389771261
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 29.91,
+      "energy": 3.154878659,
+      "carbon": 0.7287769702,
+      "water": 4.3386817521
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.2155801453,
+      "water": 2.927995041
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 0.46,
+      "energy": 0.8239626949,
+      "carbon": 0.2471888085,
+      "water": 4.3487883707
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 40.5,
+      "energy": 2.9667727357,
+      "carbon": 1.1422075032,
+      "water": 10.0336253921
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 46.0,
+      "latency": 1.21,
+      "energy": 2.559798082,
+      "carbon": 1.5358788492,
+      "water": 17.8184521102
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 121.75,
+      "energy": 8.3102039813,
+      "carbon": 2.8254693537,
+      "water": 38.3753348138
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 72.15,
+      "energy": 11.6674289598,
+      "carbon": 3.5002286879,
+      "water": 61.5794618995
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 66.0,
+      "latency": 54.94,
+      "energy": 13.5184152967,
+      "carbon": 4.5962612009,
+      "water": 62.4261106378
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 22.03,
+      "energy": 4.1236872289,
+      "carbon": 1.4020536578,
+      "water": 19.0425985247
+    },
+    {
+      "Model": "DeepSeek R1 (DeepSeek)",
+      "quality": 52.0,
+      "latency": 99.93,
+      "energy": 26.3372372711,
+      "carbon": 15.8023423627,
+      "water": 183.3303979469
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 0.7,
+      "energy": 1.1581837916,
+      "carbon": 0.393782489,
+      "water": 5.348327295
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 69.09,
+      "energy": 27.6012081276,
+      "carbon": 16.5607248766,
+      "water": 192.1287497909
+    },
+    {
+      "Model": "Mistral Large 2 (Azure)",
+      "quality": 27.0,
+      "latency": 1.67,
+      "energy": 8.325662745,
+      "carbon": 2.8307253333,
+      "water": 38.4467211762
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.76,
+      "energy": 1.0337174974,
+      "carbon": 0.3514639491,
+      "water": 4.7735597293
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 40.4,
+      "energy": 18.8535721775,
+      "carbon": 6.41021454,
+      "water": 87.0631029482
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 0.48,
+      "energy": 0.833994068,
+      "carbon": 0.25019822,
+      "water": 4.4017329032
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.8,
+      "energy": 0.6190121535,
+      "carbon": 0.2104641322,
+      "water": 2.8585096943
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 22.92,
+      "energy": 8.6672601619,
+      "carbon": 2.6001780486,
+      "water": 45.7448867912
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 51.0,
+      "latency": 14.64,
+      "energy": 1.25590571,
+      "carbon": 0.290114219,
+      "water": 1.727158403
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI_Studio)",
+      "quality": 60.0,
+      "latency": 34.61,
+      "energy": 3.1281082703,
+      "carbon": 0.7225930104,
+      "water": 4.3018663277
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 40.4,
+      "energy": 18.8535721775,
+      "carbon": 6.41021454,
+      "water": 87.0631029482
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 2.37,
+      "energy": 4.9485471254,
+      "carbon": 1.4845641376,
+      "water": 26.1179108281
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.84,
+      "energy": 0.7933782148,
+      "carbon": 0.269748593,
+      "water": 3.6637072561
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.91,
+      "energy": 9.7901308574,
+      "carbon": 2.9370392572,
+      "water": 51.6712801255
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 15.69,
+      "energy": 2.7859102181,
+      "carbon": 0.947209474,
+      "water": 12.8649353998
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 71.64,
+      "energy": 24.6130409,
+      "carbon": 14.7678245383,
+      "water": 171.3284706332
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 104.27,
+      "energy": 15.1570414232,
+      "carbon": 5.1533940839,
+      "water": 69.9930520006
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 17.81,
+      "energy": 1.6050410726,
+      "carbon": 0.3707644878,
+      "water": 2.2072996035
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 33.0,
+      "latency": 63.32,
+      "energy": 28.5337170022,
+      "carbon": 17.1202302013,
+      "water": 198.6198339282
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 12.49,
+      "energy": 1.3338512566,
+      "carbon": 0.3081196403,
+      "water": 1.834351407
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 29.91,
+      "energy": 3.154878659,
+      "carbon": 0.7287769702,
+      "water": 4.3386817521
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.52,
+      "energy": 0.1932772211,
+      "carbon": 0.065714255,
+      "water": 0.892526596
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 26.22,
+      "energy": 1.9736819853,
+      "carbon": 0.4559205386,
+      "water": 2.7142654092
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 1.26,
+      "energy": 1.5808434079,
+      "carbon": 0.4742530224,
+      "water": 8.3435251025
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 9.18,
+      "energy": 4.0968481121,
+      "carbon": 1.3929283581,
+      "water": 18.9186593175
+    },
+    {
+      "Model": "o3",
+      "quality": 65.0,
+      "latency": 4.6,
+      "energy": 1.2196758711,
+      "carbon": 0.414689796,
+      "water": 5.6322889331
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 7.95,
+      "energy": 5.7917372857,
+      "carbon": 1.7375211857,
+      "water": 30.56817974
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 18.86,
+      "energy": 11.1994874429,
+      "carbon": 3.3598462329,
+      "water": 59.1097158302
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 38.18,
+      "energy": 1.5361988565,
+      "carbon": 0.460859657,
+      "water": 8.1078958595
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 24.91,
+      "energy": 2.9803106561,
+      "carbon": 1.1474196026,
+      "water": 10.0794106389
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 17.66,
+      "energy": 1.385617268,
+      "carbon": 0.3200775888,
+      "water": 1.9055415451
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 1.22,
+      "energy": 1.6596510629,
+      "carbon": 0.4978953189,
+      "water": 8.7594636097
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.2155801453,
+      "water": 2.927995041
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 6.0,
+      "latency": 0.95,
+      "energy": 0.1199087008,
+      "carbon": 0.03597261,
+      "water": 0.6328655007
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 19.85,
+      "energy": 5.0575171554,
+      "carbon": 1.7195558328,
+      "water": 23.35489172
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 66.0,
+      "latency": 73.99,
+      "energy": 29.47483046,
+      "carbon": 17.684898274,
+      "water": 205.1708135298
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.0,
+      "energy": 6.27917404,
+      "carbon": 1.883752212,
+      "water": 33.1408196177
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.58,
+      "energy": 0.8463246357,
+      "carbon": 0.2985833315,
+      "water": 2.8858461042
+    },
+    {
+      "Model": "Claude 3.5 Haiku",
+      "quality": 19.0,
+      "latency": 2.59,
+      "energy": 8.2867419627,
+      "carbon": 2.4860225888,
+      "water": 43.7365517905
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.02,
+      "energy": 16.9996282181,
+      "carbon": 5.0998884654,
+      "water": 89.7222483004
+    },
+    {
+      "Model": "Claude 4.1 Opus",
+      "quality": 59.0,
+      "latency": 45.55,
+      "energy": 4.9879638358,
+      "carbon": 1.4963891507,
+      "water": 26.3259480765
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 53.71,
+      "energy": 14.2280283422,
+      "carbon": 8.5368170053,
+      "water": 99.0396248144
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 21.72,
+      "energy": 6.7757297391,
+      "carbon": 2.3037481113,
+      "water": 31.2893519738
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 1.87,
+      "energy": 3.4370259296,
+      "carbon": 1.212582748,
+      "water": 11.7197674162
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 3.35,
+      "energy": 0.529097827,
+      "carbon": 0.1587293481,
+      "water": 2.7925226365
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 0.83,
+      "energy": 3.2083781253,
+      "carbon": 1.0908485626,
+      "water": 14.8158318428
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 39.0,
+      "latency": 9.2,
+      "energy": 2.6084150016,
+      "carbon": 0.8868611006,
+      "water": 12.0452878468
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 92.19,
+      "energy": 6.3636621595,
+      "carbon": 2.1636451342,
+      "water": 29.386482758
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 36.52,
+      "energy": 2.9386743049,
+      "carbon": 0.999149264,
+      "water": 13.5703781295
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 10.44,
+      "energy": 0.8090852828,
+      "carbon": 0.3114978339,
+      "water": 2.7363264263
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 64.0,
+      "latency": 44.99,
+      "energy": 7.064774619,
+      "carbon": 2.4020233705,
+      "water": 32.6241199369
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.67,
+      "energy": 0.497968928,
+      "carbon": 0.1693094355,
+      "water": 2.2995493709
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 0.56,
+      "energy": 0.4845460771,
+      "carbon": 0.1453638231,
+      "water": 2.55738319
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 28.0,
+      "latency": 0.27,
+      "energy": 0.7408717028,
+      "carbon": 0.2222615108,
+      "water": 3.9102428607
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.85,
+      "energy": 0.5259558139,
+      "carbon": 0.1788249767,
+      "water": 2.4287888121
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.27,
+      "energy": 2.5282614915,
+      "carbon": 0.8596089071,
+      "water": 11.6751503875
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 1.08,
+      "energy": 5.7238845178,
+      "carbon": 1.946120736,
+      "water": 26.4320810054
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 46.0,
+      "latency": 4.52,
+      "energy": 17.8473372309,
+      "carbon": 10.7084023385,
+      "water": 124.233206511
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.49,
+      "energy": 0.2335679587,
+      "carbon": 0.089923664,
+      "water": 0.7707496778
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 1.35,
+      "energy": 1.5901014236,
+      "carbon": 0.4770304271,
+      "water": 8.3923879345
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 1.04,
+      "energy": 0.394052492,
+      "carbon": 0.118215748,
+      "water": 2.0797675754
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 40.4,
+      "energy": 18.8535721775,
+      "carbon": 6.41021454,
+      "water": 87.0631029482
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.0,
+      "energy": 6.27917404,
+      "carbon": 1.883752212,
+      "water": 33.1408196177
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 32.0,
+      "latency": 74.26,
+      "energy": 29.155617196,
+      "carbon": 17.4933703176,
+      "water": 202.9488077243
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 0.6,
+      "energy": 2.0109635346,
+      "carbon": 0.6837276018,
+      "water": 9.2863423221
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 40.4,
+      "energy": 18.8535721775,
+      "carbon": 6.41021454,
+      "water": 87.0631029482
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 14.0,
+      "latency": 1.81,
+      "energy": 9.3676698024,
+      "carbon": 2.8103009407,
+      "water": 49.4415751463
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.94,
+      "energy": 0.275148646,
+      "carbon": 0.082544594,
+      "water": 1.4522055922
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 20.04,
+      "energy": 1.5353760983,
+      "carbon": 0.5911197978,
+      "water": 5.1926419645
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.84,
+      "energy": 0.7933782148,
+      "carbon": 0.269748593,
+      "water": 3.6637072561
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 1.15,
+      "energy": 1.7710510953,
+      "carbon": 0.6248268264,
+      "water": 6.0390312277
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 3.35,
+      "energy": 0.529097827,
+      "carbon": 0.1587293481,
+      "water": 2.7925226365
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 22.46,
+      "energy": 4.5290638393,
+      "carbon": 1.5398817054,
+      "water": 20.914569801
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 42.0,
+      "latency": 11.04,
+      "energy": 9.6266332486,
+      "carbon": 3.7062538007,
+      "water": 32.5572736467
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 29.0,
+      "latency": 1.64,
+      "energy": 0.613860948,
+      "carbon": 0.2087127223,
+      "water": 2.834722163
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 21.82,
+      "energy": 2.1912079223,
+      "carbon": 0.5061690301,
+      "water": 3.0134134638
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.07,
+      "energy": 0.6758314074,
+      "carbon": 0.2384333205,
+      "water": 2.3044885519
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 19.85,
+      "energy": 5.0575171554,
+      "carbon": 1.7195558328,
+      "water": 23.35489172
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.73,
+      "energy": 4.8292652698,
+      "carbon": 1.6419501917,
+      "water": 22.3008571211
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 29.07,
+      "energy": 6.5980403522,
+      "carbon": 2.2433337197,
+      "water": 30.4688077691
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 41.0,
+      "latency": 4.72,
+      "energy": 18.4497199068,
+      "carbon": 11.0698319441,
+      "water": 128.4263211705
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 19.44,
+      "energy": 2.2171412932,
+      "carbon": 0.5121596387,
+      "water": 3.0490777967
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 45.0,
+      "latency": 1.23,
+      "energy": 8.7910609175,
+      "carbon": 3.3845584532,
+      "water": 29.7313680229
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 26.0,
+      "latency": 0.44,
+      "energy": 2.8805528192,
+      "carbon": 1.1090128354,
+      "water": 9.505521087
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 0.99,
+      "energy": 0.3455879032,
+      "carbon": 0.103676371,
+      "water": 1.8239765753
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 42.0,
+      "latency": 12.27,
+      "energy": 11.0899837071,
+      "carbon": 4.269643727,
+      "water": 37.5063248976
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 11.75,
+      "energy": 9.9165202559,
+      "carbon": 3.8178602985,
+      "water": 33.5376715055
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.53,
+      "energy": 7.2311043509,
+      "carbon": 2.4585754793,
+      "water": 33.39220688
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 92.19,
+      "energy": 6.3636621595,
+      "carbon": 2.1636451342,
+      "water": 29.386482758
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 33.84,
+      "energy": 10.0979333839,
+      "carbon": 3.4332973505,
+      "water": 46.630813805
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 66.84,
+      "energy": 11.3164285584,
+      "carbon": 3.8475857098,
+      "water": 52.2576504499
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 50.37,
+      "energy": 14.1118381516,
+      "carbon": 4.7980249715,
+      "water": 65.1664526072
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 9.79,
+      "energy": 7.389361259,
+      "carbon": 2.5123828281,
+      "water": 34.1230146722
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 40.0,
+      "latency": 24.28,
+      "energy": 7.5493417405,
+      "carbon": 2.264802522,
+      "water": 39.8446310386
+    },
+    {
+      "Model": "Mistral Large 2 (Azure)",
+      "quality": 27.0,
+      "latency": 1.67,
+      "energy": 8.325662745,
+      "carbon": 2.8307253333,
+      "water": 38.4467211762
+    },
+    {
+      "Model": "Claude 4.1 Opus",
+      "quality": 59.0,
+      "latency": 36.54,
+      "energy": 1.3815001078,
+      "carbon": 0.4144500323,
+      "water": 7.2914121479
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 4.53,
+      "energy": 4.2358309132,
+      "carbon": 1.4401825105,
+      "water": 19.5604620385
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 10.75,
+      "energy": 9.4666475118,
+      "carbon": 2.8399942536,
+      "water": 49.9639690783
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 1.02,
+      "energy": 0.2745672499,
+      "carbon": 0.1057083912,
+      "water": 0.9060430227
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 10.75,
+      "energy": 9.4666475118,
+      "carbon": 2.8399942536,
+      "water": 49.9639690783
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 18.37,
+      "energy": 4.780519179,
+      "carbon": 1.6253765209,
+      "water": 22.0757546373
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 28.0,
+      "latency": 0.51,
+      "energy": 0.1671520063,
+      "carbon": 0.050145602,
+      "water": 0.8822106945
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 56.42,
+      "energy": 3.7193787954,
+      "carbon": 1.2645887904,
+      "water": 17.1755599372
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 42.35,
+      "energy": 7.1965803425,
+      "carbon": 2.1589741028,
+      "water": 37.982793513
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 33.1,
+      "energy": 4.308280389,
+      "carbon": 1.6586879498,
+      "water": 14.5706042757
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.2155801453,
+      "water": 2.927995041
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.13,
+      "energy": 3.1426061628,
+      "carbon": 1.0684860953,
+      "water": 14.5121063159
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 7.42,
+      "energy": 1.9904034956,
+      "carbon": 0.6767371885,
+      "water": 9.1913989991
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 0.91,
+      "energy": 3.0915054321,
+      "carbon": 1.0511118469,
+      "water": 14.2761304417
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 4.53,
+      "energy": 4.2358309132,
+      "carbon": 1.4401825105,
+      "water": 19.5604620385
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 26.0,
+      "latency": 0.28,
+      "energy": 0.7209434896,
+      "carbon": 0.2775632435,
+      "water": 2.3790376268
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 19.14,
+      "energy": 3.4542639352,
+      "carbon": 1.0362791806,
+      "water": 18.2312414432
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 23.0,
+      "latency": 42.02,
+      "energy": 19.0192637179,
+      "carbon": 5.7057791154,
+      "water": 100.3816718754
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 33.1,
+      "energy": 4.308280389,
+      "carbon": 1.6586879498,
+      "water": 14.5706042757
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 0.49,
+      "energy": 2.6459505328,
+      "carbon": 0.899623181,
+      "water": 12.2186215675
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 76.33,
+      "energy": 21.3113754656,
+      "carbon": 7.2458676583,
+      "water": 98.412887418
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 18.06,
+      "energy": 15.6434019282,
+      "carbon": 5.3187566556,
+      "water": 72.2389953329
+    },
+    {
+      "Model": "o3-mini (high)",
+      "quality": 25.0,
+      "latency": 20.85,
+      "energy": 3.723926566,
+      "carbon": 1.2661350324,
+      "water": 17.1965608913
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 6.91,
+      "energy": 5.1928966613,
+      "carbon": 1.7655848649,
+      "water": 23.9800549397
+    },
+    {
+      "Model": "Grok 4",
+      "quality": 65.0,
+      "latency": 8.04,
+      "energy": 10.5469140479,
+      "carbon": 4.0605619084,
+      "water": 35.66966331
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 8.95,
+      "energy": 4.3903814151,
+      "carbon": 1.4927296811,
+      "water": 20.2741541777
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.02,
+      "energy": 2.0863376744,
+      "carbon": 0.7093548093,
+      "water": 9.6344093321
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 17.0,
+      "latency": 1.02,
+      "energy": 2.2612890234,
+      "carbon": 0.768838268,
+      "water": 10.4423096689
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 24.11,
+      "energy": 7.497270215,
+      "carbon": 2.5490718731,
+      "water": 34.6213228143
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 0.85,
+      "energy": 2.1403546728,
+      "carbon": 0.7277205888,
+      "water": 9.8838521142
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 25.52,
+      "energy": 3.0646136613,
+      "carbon": 0.7079257558,
+      "water": 4.2145466774
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 60.0,
+      "latency": 33.87,
+      "energy": 2.7530186635,
+      "carbon": 0.6359473113,
+      "water": 3.7860320886
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.85,
+      "energy": 3.6887769799,
+      "carbon": 1.2541841732,
+      "water": 17.0342451251
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 34.0,
+      "latency": 46.02,
+      "energy": 3.6715889158,
+      "carbon": 0.84813704,
+      "water": 5.0492768668
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 34.42,
+      "energy": 12.2771411498,
+      "carbon": 3.6831423449,
+      "water": 64.797458658
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 102.29,
+      "energy": 25.6909834071,
+      "carbon": 8.7349343584,
+      "water": 118.6372912336
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 1.44,
+      "energy": 8.8041781634,
+      "carbon": 2.9934205756,
+      "water": 40.656437019
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.13,
+      "energy": 3.1426061628,
+      "carbon": 1.0684860953,
+      "water": 14.5121063159
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 29.0,
+      "latency": 0.85,
+      "energy": 0.1241717822,
+      "carbon": 0.043807805,
+      "water": 0.4234080386
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 0.45,
+      "energy": 0.8740459342,
+      "carbon": 0.2622137802,
+      "water": 4.6131224357
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 41.0,
+      "latency": 78.0,
+      "energy": 12.2266629887,
+      "carbon": 4.157065416,
+      "water": 56.4609830158
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 12.0,
+      "latency": 0.64,
+      "energy": 4.4916140206,
+      "carbon": 1.3474842062,
+      "water": 23.7062659995
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 2.26,
+      "energy": 12.6973087619,
+      "carbon": 7.618385257,
+      "water": 88.3844666096
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 0.52,
+      "energy": 2.615136534,
+      "carbon": 0.8891464216,
+      "water": 12.0763269232
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 52.0,
+      "latency": 24.62,
+      "energy": 5.749650764,
+      "carbon": 2.0284767895,
+      "water": 19.6054877263
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 39.0,
+      "latency": 7.87,
+      "energy": 5.0072801681,
+      "carbon": 1.7024752571,
+      "water": 23.1229044903
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 31.39,
+      "energy": 6.3086254866,
+      "carbon": 2.1449326654,
+      "water": 29.1323312649
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.13,
+      "energy": 3.1426061628,
+      "carbon": 1.0684860953,
+      "water": 14.5121063159
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.41,
+      "energy": 0.074869125,
+      "carbon": 0.022460737,
+      "water": 0.3951513582
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 5.91,
+      "energy": 10.6074868942,
+      "carbon": 4.0838824543,
+      "water": 35.8745206762
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 12.0,
+      "latency": 0.26,
+      "energy": 0.048774298,
+      "carbon": 0.014632289,
+      "water": 0.257425609
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 11.37,
+      "energy": 0.3328319606,
+      "carbon": 0.1281403048,
+      "water": 1.1256376908
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 1.02,
+      "energy": 3.020225873,
+      "carbon": 1.0268767969,
+      "water": 13.9469716215
+    },
+    {
+      "Model": "Llama 4 Scout",
+      "quality": 14.0,
+      "latency": 2.95,
+      "energy": 0.7231639611,
+      "carbon": 0.2169491883,
+      "water": 3.8167832642
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 0.5,
+      "energy": 2.5014146624,
+      "carbon": 0.8504809852,
+      "water": 11.5511755661
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 33.0,
+      "latency": 55.27,
+      "energy": 19.008451446,
+      "carbon": 11.4050708676,
+      "water": 132.3155854228
+    },
+    {
+      "Model": "Claude 3 Haiku",
+      "quality": 12.0,
+      "latency": 1.16,
+      "energy": 0.7290033351,
+      "carbon": 0.2187010005,
+      "water": 3.8476028655
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.42,
+      "energy": 9.626638668,
+      "carbon": 5.7759832008,
+      "water": 67.00989476
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 46.0,
+      "latency": 2.16,
+      "energy": 14.0172946585,
+      "carbon": 8.4103767951,
+      "water": 97.5727325319
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 48.89,
+      "energy": 13.5041974454,
+      "carbon": 4.5914271314,
+      "water": 62.3604546317
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 51.0,
+      "latency": 12.9,
+      "energy": 1.0413394327,
+      "carbon": 0.2405494089,
+      "water": 1.4320805592
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 0.72,
+      "energy": 1.7654487885,
+      "carbon": 0.6796977836,
+      "water": 5.9707478027
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 27.5,
+      "energy": 4.0936479728,
+      "carbon": 1.5760544695,
+      "water": 13.8447174441
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.2,
+      "energy": 4.3494723529,
+      "carbon": 1.4788206,
+      "water": 20.0852419723
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 0.45,
+      "energy": 0.2307877617,
+      "carbon": 0.088853288,
+      "water": 0.7615753202
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 57.0,
+      "latency": 16.94,
+      "energy": 1.5516348501,
+      "carbon": 0.5973794173,
+      "water": 5.247629063
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 42.7,
+      "energy": 6.7048255875,
+      "carbon": 2.011447676,
+      "water": 35.3873636798
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.12,
+      "energy": 0.8051633303,
+      "carbon": 0.2737555323,
+      "water": 3.718129236
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 28.93,
+      "energy": 5.1428932562,
+      "carbon": 1.8144127408,
+      "water": 17.5365313046
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 88.81,
+      "energy": 23.8655309494,
+      "carbon": 8.1142805228,
+      "water": 110.2076125625
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 51.0,
+      "latency": 49.57,
+      "energy": 3.5679189004,
+      "carbon": 1.2130924261,
+      "water": 16.4761397793
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 60.0,
+      "latency": 34.28,
+      "energy": 3.1271802589,
+      "carbon": 0.7223786398,
+      "water": 4.3005900992
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 33.0,
+      "latency": 42.34,
+      "energy": 16.6574972343,
+      "carbon": 9.9944983406,
+      "water": 115.9508708268
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 26.41,
+      "energy": 4.6697206767,
+      "carbon": 1.5877050301,
+      "water": 21.5641029821
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 7.94,
+      "energy": 4.4762516794,
+      "carbon": 1.521925571,
+      "water": 20.6706907909
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 82.21,
+      "energy": 27.9641165349,
+      "carbon": 9.5077996219,
+      "water": 129.1342952843
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 1.47,
+      "energy": 2.2866186971,
+      "carbon": 0.777450357,
+      "water": 10.5592784832
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 21.26,
+      "energy": 2.0760583645,
+      "carbon": 0.4795694822,
+      "water": 2.8550564114
+    },
+    {
+      "Model": "GPT-5 (low)",
+      "quality": 62.0,
+      "latency": 10.07,
+      "energy": 2.806262884,
+      "carbon": 0.9541293806,
+      "water": 12.9589211037
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.43,
+      "energy": 0.1203419314,
+      "carbon": 0.036102579,
+      "water": 0.6351520462
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 0.8,
+      "energy": 0.7322600803,
+      "carbon": 0.2583413563,
+      "water": 2.4969022653
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.4,
+      "energy": 0.4233462566,
+      "carbon": 0.143937727,
+      "water": 1.9549525351
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 19.34,
+      "energy": 1.4527495493,
+      "carbon": 0.5593085765,
+      "water": 4.9131989757
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.45,
+      "energy": 0.4777954864,
+      "carbon": 0.1624504654,
+      "water": 2.2063912998
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 15.0,
+      "latency": 0.36,
+      "energy": 0.2129322137,
+      "carbon": 0.063879664,
+      "water": 1.1238338102
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 6.0,
+      "latency": 0.63,
+      "energy": 0.4970883495,
+      "carbon": 0.1491265049,
+      "water": 2.6235799836
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 1.85,
+      "energy": 3.6887769799,
+      "carbon": 1.2541841732,
+      "water": 17.0342451251
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.2155801453,
+      "water": 2.927995041
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 55.28,
+      "energy": 4.0793177516,
+      "carbon": 1.3869680355,
+      "water": 18.8377066173
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 15.4,
+      "energy": 4.5307159569,
+      "carbon": 1.3592147871,
+      "water": 23.9126419029
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 34.0,
+      "energy": 5.3648122756,
+      "carbon": 1.8240361737,
+      "water": 24.773936687
+    },
+    {
+      "Model": "Mistral Large 2 (Azure)",
+      "quality": 15.0,
+      "latency": 1.66,
+      "energy": 8.5769796018,
+      "carbon": 2.9161730646,
+      "water": 39.6072665183
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 61.0,
+      "latency": 27.26,
+      "energy": 5.8886378093,
+      "carbon": 2.0775114191,
+      "water": 20.0794137
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 68.0,
+      "latency": 46.41,
+      "energy": 11.4314793706,
+      "carbon": 3.886702986,
+      "water": 52.7889386651
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 18.86,
+      "energy": 11.1994874429,
+      "carbon": 3.3598462329,
+      "water": 59.1097158302
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 11.69,
+      "energy": 0.9478188253,
+      "carbon": 0.3649102477,
+      "water": 3.2055232671
+    },
+    {
+      "Model": "GPT-5 mini (medium)",
+      "quality": 39.0,
+      "latency": 16.45,
+      "energy": 2.4691106872,
+      "carbon": 0.8394976337,
+      "water": 11.4020004234
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 20.49,
+      "energy": 8.639133686,
+      "carbon": 2.9373054531,
+      "water": 39.8942851987
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 64.0,
+      "latency": 111.67,
+      "energy": 13.1679431419,
+      "carbon": 4.4771006682,
+      "water": 60.8076802946
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 59.0,
+      "latency": 46.0,
+      "energy": 7.3831977798,
+      "carbon": 2.6047921767,
+      "water": 25.1756496866
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 26.0,
+      "latency": 1.81,
+      "energy": 8.50604833,
+      "carbon": 3.274828607,
+      "water": 28.0690641154
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 1.22,
+      "energy": 1.6596510629,
+      "carbon": 0.4978953189,
+      "water": 8.7594636097
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 21.0,
+      "latency": 1.02,
+      "energy": 2.3291874773,
+      "carbon": 0.7919237423,
+      "water": 10.755855029
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 44.8,
+      "energy": 4.9598675383,
+      "carbon": 1.4879602615,
+      "water": 26.1776587759
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.64,
+      "energy": 0.1361125494,
+      "carbon": 0.040833765,
+      "water": 0.7183877083
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 57.0,
+      "latency": 37.8,
+      "energy": 5.9937049251,
+      "carbon": 2.3075763962,
+      "water": 19.7785953366
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 92.19,
+      "energy": 6.3636621595,
+      "carbon": 2.1636451342,
+      "water": 29.386482758
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 9.0,
+      "latency": 0.35,
+      "energy": 0.4333449017,
+      "carbon": 0.1300034705,
+      "water": 2.2871487759
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.53,
+      "energy": 0.6592412687,
+      "carbon": 0.2241420314,
+      "water": 3.0442820015
+    },
+    {
+      "Model": "Llama 3.1 70B Latency Optimized",
+      "quality": 12.0,
+      "latency": 1.06,
+      "energy": 0.3810426799,
+      "carbon": 0.114312804,
+      "water": 2.0111031548
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.91,
+      "energy": 0.7060083589,
+      "carbon": 0.240042842,
+      "water": 3.2602457431
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 66.0,
+      "latency": 33.31,
+      "energy": 9.8411899313,
+      "carbon": 3.4719718078,
+      "water": 33.5570517815
+    },
+    {
+      "Model": "GPT-5 mini (minimal)",
+      "quality": 42.0,
+      "latency": 0.99,
+      "energy": 0.5539705476,
+      "carbon": 0.1954408092,
+      "water": 1.8889604286
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 44.0,
+      "latency": 63.73,
+      "energy": 14.2780995671,
+      "carbon": 4.854553853,
+      "water": 65.9342240722
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 26.0,
+      "latency": 39.65,
+      "energy": 3.31417377,
+      "carbon": 1.1268190816,
+      "water": 15.3043810143
+    },
+    {
+      "Model": "Llama 3.1 70B Standard",
+      "quality": 23.0,
+      "latency": 0.64,
+      "energy": 4.369715011,
+      "carbon": 1.3109145033,
+      "water": 23.0628958586
+    },
+    {
+      "Model": "o4-mini (high)",
+      "quality": 33.0,
+      "latency": 19.85,
+      "energy": 5.0575171554,
+      "carbon": 1.7195558328,
+      "water": 23.35489172
+    },
+    {
+      "Model": "Claude 3.7 Sonnet",
+      "quality": 50.0,
+      "latency": 19.04,
+      "energy": 5.3066288095,
+      "carbon": 2.0430520917,
+      "water": 17.5113164789
+    },
+    {
+      "Model": "Llama 3.1 405B Latency Optimized",
+      "quality": 17.0,
+      "latency": 2.15,
+      "energy": 4.6100635178,
+      "carbon": 1.3830190554,
+      "water": 24.33142998
+    },
+    {
+      "Model": "Claude 4.5 Haiku",
+      "quality": 37.0,
+      "latency": 14.33,
+      "energy": 0.5413061614,
+      "carbon": 0.1623918484,
+      "water": 2.8569569403
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 34.0,
+      "latency": 26.29,
+      "energy": 1.9809930842,
+      "carbon": 0.4576094025,
+      "water": 2.724319847
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 0.9,
+      "energy": 2.1924965873,
+      "carbon": 0.7454488397,
+      "water": 10.1246360262
+    },
+    {
+      "Model": "GPT-5 nano (medium)",
+      "quality": 49.0,
+      "latency": 55.85,
+      "energy": 3.9369138517,
+      "carbon": 1.3385507096,
+      "water": 18.180105751
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 17.52,
+      "energy": 1.8089308019,
+      "carbon": 0.417863015,
+      "water": 2.487694745
+    },
+    {
+      "Model": "GPT-5 mini (high)",
+      "quality": 64.0,
+      "latency": 51.72,
+      "energy": 6.333882765,
+      "carbon": 2.1535201401,
+      "water": 29.2489657686
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 1.34,
+      "energy": 2.1536996836,
+      "carbon": 0.7322578924,
+      "water": 9.945477467
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 13.0,
+      "latency": 0.39,
+      "energy": 0.510095862,
+      "carbon": 0.1734325931,
+      "water": 2.3555498205
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 22.0,
+      "latency": 0.97,
+      "energy": 2.1867323253,
+      "carbon": 0.743488991,
+      "water": 10.0980174879
+    },
+    {
+      "Model": "DeepSeek V3.2 Exp",
+      "quality": 32.0,
+      "latency": 67.36,
+      "energy": 17.7428894515,
+      "carbon": 10.6457336709,
+      "water": 123.5061578551
+    },
+    {
+      "Model": "DeepSeek V3.2",
+      "quality": 42.0,
+      "latency": 65.75,
+      "energy": 17.3804525766,
+      "carbon": 10.428271546,
+      "water": 120.9832775766
+    },
+    {
+      "Model": "DeepSeek R1 (Azure)",
+      "quality": 27.0,
+      "latency": 24.49,
+      "energy": 8.7391417319,
+      "carbon": 2.9713081889,
+      "water": 40.35610807
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 60.0,
+      "latency": 42.58,
+      "energy": 3.5080487101,
+      "carbon": 0.810359252,
+      "water": 4.8243715747
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 32.0,
+      "latency": 24.91,
+      "energy": 2.9803106561,
+      "carbon": 1.1474196026,
+      "water": 10.0794106389
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 57.0,
+      "latency": 16.12,
+      "energy": 0.444612448,
+      "carbon": 0.1711757927,
+      "water": 1.5036793008
+    },
+    {
+      "Model": "Llama 3 70B",
+      "quality": 9.0,
+      "latency": 0.68,
+      "energy": 2.6337281602,
+      "carbon": 0.7901184481,
+      "water": 13.9005399951
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 22.41,
+      "energy": 2.1570668126,
+      "carbon": 0.4982824337,
+      "water": 2.9664616074
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 0.68,
+      "energy": 4.0333381239,
+      "carbon": 1.5528351777,
+      "water": 13.6407495351
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 35.15,
+      "energy": 12.4283228945,
+      "carbon": 3.7284968683,
+      "water": 65.5953799924
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 51.0,
+      "latency": 13.45,
+      "energy": 1.147636186,
+      "carbon": 0.2651039589,
+      "water": 1.5782629746
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 14.0,
+      "latency": 8.7,
+      "energy": 3.8333927242,
+      "carbon": 1.1500178173,
+      "water": 20.2322432833
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 27.0,
+      "latency": 0.71,
+      "energy": 1.636969727,
+      "carbon": 0.556569707,
+      "water": 7.5592923465
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.25,
+      "energy": 0.050816593,
+      "carbon": 0.015244978,
+      "water": 0.2682046309
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high) Fast",
+      "quality": 32.0,
+      "latency": 11.11,
+      "energy": 0.8900195119,
+      "carbon": 0.3426575121,
+      "water": 3.0100459893
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.22,
+      "energy": 4.387485191,
+      "carbon": 1.491744965,
+      "water": 20.2607798286
+    },
+    {
+      "Model": "Llama 3.3 70B",
+      "quality": 28.0,
+      "latency": 0.36,
+      "energy": 0.2301007051,
+      "carbon": 0.069030212,
+      "water": 1.2144473003
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.48,
+      "energy": 0.6005518418,
+      "carbon": 0.2118746898,
+      "water": 2.0477959875
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.83,
+      "energy": 7.1408856042,
+      "carbon": 2.5193044412,
+      "water": 24.3493997837
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 60.0,
+      "latency": 22.51,
+      "energy": 1.6494689461,
+      "carbon": 0.3810273265,
+      "water": 2.2683981194
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 19.0,
+      "latency": 0.48,
+      "energy": 0.1495705801,
+      "carbon": 0.044871174,
+      "water": 0.7894177774
+    },
+    {
+      "Model": "Claude 3.7 Sonnet",
+      "quality": 50.0,
+      "latency": 19.94,
+      "energy": 5.3832152346,
+      "carbon": 2.0725378653,
+      "water": 17.7640436201
+    },
+    {
+      "Model": "GPT-5 nano (minimal)",
+      "quality": 14.0,
+      "latency": 0.98,
+      "energy": 0.6340592509,
+      "carbon": 0.2155801453,
+      "water": 2.927995041
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 31.02,
+      "energy": 10.5383654433,
+      "carbon": 3.5830442507,
+      "water": 48.66466614
+    },
+    {
+      "Model": "GPT-4o (Aug)",
+      "quality": 19.0,
+      "latency": 1.3,
+      "energy": 3.1720216493,
+      "carbon": 1.0784873608,
+      "water": 14.6479428306
+    },
+    {
+      "Model": "GPT-4o (Nov)",
+      "quality": 27.0,
+      "latency": 0.33,
+      "energy": 1.0947130102,
+      "carbon": 0.3722024235,
+      "water": 5.0552282937
+    },
+    {
+      "Model": "Grok 3 Fast",
+      "quality": 25.0,
+      "latency": 5.91,
+      "energy": 10.6074868942,
+      "carbon": 4.0838824543,
+      "water": 35.8745206762
+    },
+    {
+      "Model": "GPT-5 (medium)",
+      "quality": 42.0,
+      "latency": 37.56,
+      "energy": 11.648231132,
+      "carbon": 3.9603985849,
+      "water": 53.78986733
+    },
+    {
+      "Model": "Llama 3.2 11B (Vision)",
+      "quality": 16.0,
+      "latency": 0.4,
+      "energy": 0.1200002327,
+      "carbon": 0.04620009,
+      "water": 0.3959881363
+    },
+    {
+      "Model": "o3",
+      "quality": 38.0,
+      "latency": 6.39,
+      "energy": 3.5319518267,
+      "carbon": 1.2008636211,
+      "water": 16.3100489713
+    },
+    {
+      "Model": "GPT-5 (high)",
+      "quality": 45.0,
+      "latency": 97.32,
+      "energy": 21.7247505976,
+      "carbon": 7.3864152032,
+      "water": 100.3217947241
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 60.0,
+      "latency": 25.82,
+      "energy": 1.9232085398,
+      "carbon": 0.4442611727,
+      "water": 2.6448528451
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.13,
+      "energy": 3.1426061628,
+      "carbon": 1.0684860953,
+      "water": 14.5121063159
+    },
+    {
+      "Model": "o1",
+      "quality": 31.0,
+      "latency": 37.38,
+      "energy": 10.8906938764,
+      "carbon": 3.702835918,
+      "water": 50.291668508
+    },
+    {
+      "Model": "Claude 4 Opus",
+      "quality": 54.0,
+      "latency": 45.9,
+      "energy": 4.8753161983,
+      "carbon": 1.4625948595,
+      "water": 25.7314057037
+    },
+    {
+      "Model": "Llama 3.1 405B Standard",
+      "quality": 26.0,
+      "latency": 1.32,
+      "energy": 2.2097700399,
+      "carbon": 0.8507614654,
+      "water": 7.2920085245
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 89.61,
+      "energy": 5.9316617258,
+      "carbon": 2.0167649868,
+      "water": 27.3915664697
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 17.81,
+      "energy": 1.6050410726,
+      "carbon": 0.3707644878,
+      "water": 2.2072996035
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.81,
+      "energy": 0.2347453861,
+      "carbon": 0.070423616,
+      "water": 1.2389614377
+    },
+    {
+      "Model": "GPT-4.1 nano",
+      "quality": 27.0,
+      "latency": 0.57,
+      "energy": 1.0374358617,
+      "carbon": 0.366007372,
+      "water": 3.5375080833
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 24.0,
+      "latency": 1.37,
+      "energy": 3.2161427471,
+      "carbon": 1.093488534,
+      "water": 14.8516877573
+    },
+    {
+      "Model": "GPT-5 (minimal)",
+      "quality": 43.0,
+      "latency": 1.24,
+      "energy": 2.412626675,
+      "carbon": 0.8202930695,
+      "water": 11.1411653243
+    },
+    {
+      "Model": "GPT-5 nano (high)",
+      "quality": 27.0,
+      "latency": 57.17,
+      "energy": 4.4089194246,
+      "carbon": 1.499032604,
+      "water": 20.3597600573
+    },
+    {
+      "Model": "Gemini 2.5 Flash (Vertex)",
+      "quality": 27.0,
+      "latency": 16.24,
+      "energy": 1.4914756703,
+      "carbon": 0.3445308798,
+      "water": 2.0511211283
+    },
+    {
+      "Model": "DeepSeek V3 (Azure)",
+      "quality": 41.0,
+      "latency": 1.94,
+      "energy": 3.9586135027,
+      "carbon": 1.3459285909,
+      "water": 18.2803116391
+    },
+    {
+      "Model": "Claude 4.5 Sonnet",
+      "quality": 43.0,
+      "latency": 9.91,
+      "energy": 9.7901308574,
+      "carbon": 2.9370392572,
+      "water": 51.6712801255
+    },
+    {
+      "Model": "GPT-4.1",
+      "quality": 26.0,
+      "latency": 1.13,
+      "energy": 3.1426061628,
+      "carbon": 1.0684860953,
+      "water": 14.5121063159
+    },
+    {
+      "Model": "Kimi K2 Thinking",
+      "quality": 41.0,
+      "latency": 17.63,
+      "energy": 6.2420072236,
+      "carbon": 1.8726021671,
+      "water": 32.9446570729
+    },
+    {
+      "Model": "Grok 3 mini Reasoning (high)",
+      "quality": 57.0,
+      "latency": 16.36,
+      "energy": 1.4029652542,
+      "carbon": 0.540141623,
+      "water": 4.7448284896
+    },
+    {
+      "Model": "Llama 3.2 1B",
+      "quality": 9.0,
+      "latency": 0.8,
+      "energy": 0.575145616,
+      "carbon": 0.1725436849,
+      "water": 3.0355580219
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 0.63,
+      "energy": 1.2684106882,
+      "carbon": 0.431259634,
+      "water": 5.8573393564
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI_Studio)",
+      "quality": 60.0,
+      "latency": 31.44,
+      "energy": 2.5650347217,
+      "carbon": 0.592523021,
+      "water": 3.527511053
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 2.71,
+      "energy": 0.5047113485,
+      "carbon": 0.1514134046,
+      "water": 2.66381337
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 23.0,
+      "latency": 0.79,
+      "energy": 2.7905383303,
+      "carbon": 0.9487830323,
+      "water": 12.8863073612
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.27,
+      "energy": 0.1788799267,
+      "carbon": 0.053663978,
+      "water": 0.9441094237
+    },
+    {
+      "Model": "Llama 3.1 8B",
+      "quality": 17.0,
+      "latency": 0.55,
+      "energy": 0.4426103575,
+      "carbon": 0.132783107,
+      "water": 2.3360508762
+    },
+    {
+      "Model": "Llama 4 Maverick",
+      "quality": 18.0,
+      "latency": 0.78,
+      "energy": 0.070053218,
+      "carbon": 0.021015965,
+      "water": 0.3697335118
+    },
+    {
+      "Model": "o3",
+      "quality": 65.0,
+      "latency": 16.07,
+      "energy": 4.6393390298,
+      "carbon": 1.5773752701,
+      "water": 21.423804877
+    },
+    {
+      "Model": "Claude 4 Sonnet",
+      "quality": 39.0,
+      "latency": 10.75,
+      "energy": 9.4666475118,
+      "carbon": 2.8399942536,
+      "water": 49.9639690783
+    },
+    {
+      "Model": "Gemini 2.5 Pro Vertex",
+      "quality": 35.0,
+      "latency": 24.59,
+      "energy": 2.2039819352,
+      "carbon": 0.509119827,
+      "water": 3.0309806614
+    },
+    {
+      "Model": "DeepSeek V3 (DeepSeek)",
+      "quality": 28.0,
+      "latency": 1.77,
+      "energy": 10.9222730874,
+      "carbon": 6.5533638524,
+      "water": 76.0286529289
+    },
+    {
+      "Model": "GPT-4.1 mini",
+      "quality": 42.0,
+      "latency": 0.79,
+      "energy": 2.6860313653,
+      "carbon": 0.913250664,
+      "water": 12.4037091264
+    },
+    {
+      "Model": "Gemini 2.5 Pro (AI Studio)",
+      "quality": 35.0,
+      "latency": 23.45,
+      "energy": 2.5377477858,
+      "carbon": 0.5862197385,
+      "water": 3.4899852577
+    },
+    {
+      "Model": "Mistral Medium 3",
+      "quality": 19.0,
+      "latency": 1.44,
+      "energy": 8.8041781634,
+      "carbon": 2.9934205756,
+      "water": 40.656437019
+    }
+  ],
+  "timeline": [
+    {
+      "name": "2025-09",
+      "value": 4006
+    },
+    {
+      "name": "2025-10",
+      "value": 5459
+    },
+    {
+      "name": "2025-11",
+      "value": 4737
+    },
+    {
+      "name": "2025-12",
+      "value": 5620
+    },
+    {
+      "name": "2026-01",
+      "value": 5238
+    },
+    {
+      "name": "2026-02",
+      "value": 3578
+    },
+    {
+      "name": "2026-03",
+      "value": 5522
+    },
+    {
+      "name": "2026-04",
+      "value": 5103
+    },
+    {
+      "name": "2026-05",
+      "value": 4979
+    },
+    {
+      "name": "2026-06",
+      "value": 4740
+    },
+    {
+      "name": "2026-07",
+      "value": 1834
+    },
+    {
+      "name": "2026-08",
+      "value": 1612
+    },
+    {
+      "name": "2026-09",
+      "value": 1560
+    },
+    {
+      "name": "2026-10",
+      "value": 2968
+    },
+    {
+      "name": "2026-11",
+      "value": 2970
+    }
+  ]
+}

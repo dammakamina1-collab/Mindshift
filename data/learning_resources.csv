@@ -1,0 +1,17 @@
+id,title,publisher,provider,type,language,level,price,minutes,credential,url,verified_on,tasks
+openai-prompt,Prompt engineering,OpenAI,OpenAI,documentation,en,intermediate,free,,,https://developers.openai.com/api/docs/guides/prompt-engineering,2026-12-06,data_analysis|formula|summary|letter|draft|extraction|question
+claude-prompt,Prompt engineering overview,Anthropic,Anthropic,documentation,en,intermediate,free,,,https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview,2026-12-06,summary|letter|draft|extraction|question
+gemini-prompt,Prompt design strategies,Google,Google,documentation,en,intermediate,free,,,https://aistudio.google.com/docs/prompting-strategies,2026-12-06,data_analysis|formula|summary|letter|draft|extraction|question
+llama-models,Llama models and utilities,Meta,Meta,documentation,en,advanced,free,,,https://github.com/meta-llama/llama-models,2026-12-06,data_analysis|formula|summary|letter|draft|extraction|question
+mistral-docs,Mistral documentation,Mistral AI,Mistral AI,documentation,en,intermediate,free,,,https://docs.mistral.ai/,2026-12-06,data_analysis|summary|letter|draft|extraction|question
+deepseek-start,Your First API Call,DeepSeek,DeepSeek,tutorial,en,intermediate,free,,,https://api-docs.deepseek.com/,2026-12-06,data_analysis|formula|summary|extraction|question
+grok-start,Grok API documentation,Grok,xAI,documentation,en,intermediate,free,,,https://docs.grok.com/overview,2026-12-06,data_analysis|formula|summary|letter|draft|question
+kimi-start,Kimi API Quickstart,Moonshot,Moonshot,tutorial,en,intermediate,free,,,https://platform.kimi.ai/docs/get-your-api-key,2026-12-06,data_analysis|summary|letter|draft|extraction|question
+ms-fluency,Maîtrise de l’IA,Microsoft Learn,all,course,fr,beginner,free,278,,https://learn.microsoft.com/fr-fr/training/paths/ai-fluency/,2026-12-06,data_analysis|formula|summary|letter|draft|extraction|question
+ms-genai,Présentation de l’IA et des agents génératifs,Microsoft Learn,all,course,fr,beginner,free,37,,https://learn.microsoft.com/fr-ca/training/modules/fundamentals-generative-ai/,2026-12-06,summary|letter|draft|extraction|question
+ms-excel,Analyse de données dans Excel,Microsoft Support,all,tutorial,fr,beginner,free,,,https://support.microsoft.com/fr-fr/excel/analyze-data-in-excel,2026-12-06,data_analysis|formula
+ms-video,Prompt Engineering dans Security Copilot,Microsoft Learn,all,video,fr,beginner,free,,,https://learn.microsoft.com/fr-fr/shows/microsoft-security-copilot-flight-school/prompt-engineering,2026-12-06,letter|draft|summary|question
+ms-workshop,Agent in a Day – Atelier en ligne,Microsoft Learn,all,workshop,fr,beginner,,179,,https://learn.microsoft.com/fr-fr/training/paths/agents-online-workshop/,2026-12-06,draft|extraction|question
+hf-llm,LLM Course,Hugging Face,all,course,en,intermediate,free,,,https://huggingface.co/learn/llm-course/chapter1/1,2026-12-06,data_analysis|formula|summary|extraction|question
+google-skills,Prompt Design in Agent Platform,Google Skills,Google,course,en,beginner,,60,Skill badge,https://www.skills.google/course_templates/976,2026-12-06,data_analysis|summary|draft|question
+ms-ai901,Microsoft Azure AI Fundamentals – examen AI-901,Microsoft Learn,all,certification,fr,beginner,regional,,Microsoft Certified Azure AI Fundamentals,https://learn.microsoft.com/fr-fr/credentials/certifications/exams/ai-901/,2026-12-06,data_analysis|formula|summary|letter|draft|extraction|question

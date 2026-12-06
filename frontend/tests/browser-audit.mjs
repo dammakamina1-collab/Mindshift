@@ -1,0 +1,245 @@
+import assert from 'node:assert/strict'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { fileURLToPath } from 'node:url'
+import path from 'node:path'
+import { chromium } from 'playwright-core'
+import axe from 'axe-core'
+
+const base = process.env.ECOMIND_FRONTEND_URL || 'http://127.0.0.1:5173/'
+const browser = await chromium.launch(process.env.ECOMIND_BROWSER_EXECUTABLE
+  ? { executablePath: process.env.ECOMIND_BROWSER_EXECUTABLE }
+  : { channel: 'msedge' })
+const output = fileURLToPath(new URL('../../reports/browser/', import.meta.url))
+await mkdir(output, { recursive: true })
+const done = []
+const pageErrors = []
+const a11y = {}
+const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce' })
+const page = await context.newPage()
+page.setDefaultTimeout(12000)
+page.on('pageerror', error => pageErrors.push(error.message))
+
+async function heading(text, level = 1) {
+  await page.getByRole('heading', { name: text, level, exact: true }).waitFor()
+}
+
+async function nav(name, title = name) {
+  await page.getByRole('navigation').getByRole('link', { name, exact: true }).click()
+  await heading(title)
+}
+
+async function snapshot(name) {
+  await page.screenshot({ path: path.join(output, name + '.png'), animations: 'disabled' })
+}
+
+async function accessibility(name) {
+  await page.evaluate(axe.source)
+  const result = await page.evaluate(() => window.axe.run(document, {
+    runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'],
+  }))
+  a11y[name] = result.violations.map(item => ({ rule: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) }))
+}
+
+try {
+  await page.goto(base)
+  await heading('Trouver mon IA optimale')
+  assert.equal(await page.getByLabel('Organisation', { exact: true }).count(), 0)
+  assert.equal(await page.locator('input[type=file]').count(), 0)
+  await page.getByRole('button', { name: 'Excel', exact: true }).click()
+  await page.getByRole('button', { name: 'Utiliser un exemple' }).click()
+  assert.match(await page.getByLabel('Votre demande').inputValue(), /Analyse les dépenses/)
+  await snapshot('desktop-finder')
+  await accessibility('finder_quick')
+  await page.getByRole('button', { name: 'Recommander une IA' }).click()
+  await heading('Recommandation')
+  await heading('Tâche détectée · Analyse de données', 2)
+  await heading('o3', 2)
+  assert(!await page.evaluate(() => Object.values(localStorage).some(value => value.includes('Analyse les dépenses'))))
+  await page.getByRole('link', { name: 'Modifier la demande' }).click()
+  await heading('Trouver mon IA optimale')
+  await page.getByRole('button', { name: 'PDF', exact: true }).click()
+  await page.getByLabel('Votre demande').fill('Résume le rapport en cinq points et indique les principales décisions.')
+  await page.getByRole('button', { name: 'Recommander une IA' }).click()
+  await heading('Tâche détectée · Synthèse de document', 2)
+  done.push('Default prompt-first workflow, input type, detected task, and text kept out of browser storage')
+
+  await nav('Vue d’ensemble')
+  await heading('Vue d’ensemble')
+  await page.getByText('API connectée', { exact: true }).waitFor()
+  await page.getByText('Lignes nettoyées', { exact: true }).waitFor()
+  await heading('Comparer les prédicteurs', 2)
+  for (const title of ['Répartition par fournisseur', 'Longueurs de sortie', 'Distribution environnementale', 'Qualité et empreinte']) {
+    assert.equal(await page.getByRole('heading', { name: title, exact: true }).count(), 0)
+  }
+  await page.locator('.recharts-bar-rectangle').first().waitFor()
+  await snapshot('desktop-overview')
+  await accessibility('overview_light')
+  await page.getByRole('button', { name: 'Activer le mode sombre' }).click()
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark')
+  await page.reload()
+  await page.getByText('API connectée', { exact: true }).waitFor()
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark')
+  await snapshot('desktop-dark')
+  await accessibility('overview_dark')
+  await page.getByRole('button', { name: 'Activer le mode clair' }).click()
+  done.push('Overview API charts, theme switch and persistence')
+
+  await page.getByRole('link', { name: 'Trouver mon IA optimale' }).click()
+  await heading('Trouver mon IA optimale')
+  await page.getByRole('button', { name: 'Réglages avancés' }).click()
+  await page.getByRole('button', { name: 'Analyse municipale' }).click()
+  await page.getByRole('button', { name: 'PDF Rapports et synthèses' }).click()
+  assert.equal(await page.getByLabel('Tâche administrative').inputValue(), 'summary')
+  await page.getByRole('button', { name: 'Analyse municipale' }).click()
+  await accessibility('finder')
+  await page.getByRole('button', { name: 'Continuer' }).click()
+  await page.getByRole('slider', { name: /Électricité/ }).press('ArrowRight')
+  await page.getByRole('slider', { name: /Électricité/ }).press('ArrowLeft')
+  await page.getByRole('button', { name: 'Continuer' }).click()
+  await page.getByRole('button', { name: 'Trouver mon IA optimale' }).click()
+  await heading('Recommandation')
+  await heading('o3', 2)
+  const jsonDownload = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Export JSON' }).click()
+  assert.equal((await jsonDownload).suggestedFilename(), 'ecomind-recommandation.json')
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.getByRole('button', { name: 'Copier', exact: true }).click()
+  await page.getByText('Copié', { exact: true }).waitFor()
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /Analyse de données/)
+  await page.getByRole('button', { name: 'Eau', exact: true }).last().click()
+  await page.getByLabel('Trier par').selectOption('latency')
+  await page.evaluate(() => scrollTo(0, 0))
+  await snapshot('desktop-results')
+  await accessibility('recommendation')
+  done.push('Finder steps, input-specific tasks, sliders, real recommendation, clipboard, sorting and JSON export')
+
+  await page.getByRole('link', { name: 'Comparer l’impact' }).click()
+  await heading('Impact environnemental')
+  await page.getByLabel('Employés', { exact: true }).fill('100')
+  await page.getByLabel('Modèle de référence').selectOption('o3')
+  await page.getByLabel('Variante comparée').selectOption('Claude 4.5 Sonnet')
+  await page.getByRole('button', { name: 'Simuler l’impact' }).click()
+  await page.getByRole('heading', { name: /220.000 requêtes annuelles/ }).waitFor()
+  assert.equal(await page.locator('.increased').count(), 3)
+  await page.getByRole('button', { name: 'Carbone', exact: true }).click()
+  await accessibility('simulator')
+  done.push('Environmental simulator, volume, baseline and metric controls')
+
+  await nav('Machine Learning Lab')
+  await heading('HistGradientBoosting', 2)
+  await page.getByRole('button', { name: 'Carbone', exact: true }).click()
+  await page.getByLabel('Échantillon évalué').selectOption('validation')
+  await page.getByLabel('Algorithme visualisé').selectOption('ridge')
+  await page.getByLabel('Variante du modèle').selectOption('o3')
+  await page.getByRole('button', { name: 'Prédire l’empreinte' }).click()
+  await page.getByText('Estimation du jeu officiel', { exact: true }).waitFor()
+  await accessibility('ml_lab')
+  done.push('ML Lab metrics, target and holdout controls, and live predictions')
+
+  await heading('OPTIMA', 2)
+  await heading('Best Performing Model – Final Recommendation', 2)
+  await page.getByText(/Meilleure régression apprise · HistGradientBoosting/).waitFor()
+  await page.getByText(/Inférence la plus rapide · Dernière observation connue/).waitFor()
+  const optimaCatalog = page.getByRole('heading', { name: 'Évaluation par variante du catalogue', exact: true }).locator('..').locator('..').locator('..')
+  assert.equal(await optimaCatalog.getByRole('row').count(), 83)
+  assert(await optimaCatalog.getByText('Aucune observation exploitable dans le test final.').count())
+  await page.getByLabel('Prédicteur par variante').selectOption('ridge')
+  await page.getByRole('heading', { name: 'Best Performing Model – Final Recommendation' }).waitFor()
+  assert.equal(await page.getByLabel('Prédicteur par variante').inputValue(), 'ridge')
+  await optimaCatalog.getByRole('button', { name: 'Carbone', exact: true }).click()
+  await optimaCatalog.getByRole('columnheader', { name: 'MAE (gCO₂e)', exact: true }).waitFor()
+  await page.getByRole('heading', { name: 'OPTIMA', exact: true }).scrollIntoViewIfNeeded()
+  await snapshot('desktop-optima')
+  done.push('OPTIMA ranking, full catalog coverage, and changing predictor and target')
+
+  await nav('Data Lab')
+  await heading('Données manquantes', 2)
+  await heading('Fournisseurs', 2)
+  await heading('Chronologie du jeu de données', 2)
+  assert.equal(await page.getByRole('heading', { name: 'Carte de corrélation', exact: true }).count(), 0)
+  assert.equal(await page.getByRole('heading', { name: 'Premier token et empreinte', exact: true }).count(), 0)
+  await page.getByRole('searchbox', { name: 'Recherche' }).fill('Claude')
+  const dataCard = page.getByRole('heading', { name: 'Aperçu des données nettoyées' }).locator('..').locator('..').locator('..')
+  await dataCard.getByRole('cell', { name: /Claude/, exact: false }).first().waitFor()
+  await page.getByLabel('Trier par').selectOption('Model')
+  await page.getByRole('button', { name: 'Croissant ↑' }).or(page.getByRole('button', { name: 'Décroissant ↓' })).click()
+  const csvDownload = page.waitForEvent('download')
+  await page.getByRole('link', { name: 'CSV nettoyé' }).click()
+  assert.equal((await csvDownload).suggestedFilename(), 'cleaned_environmental_dataset.csv')
+  await page.getByLabel('Filtrer les variables').selectOption('excluded')
+  await page.getByRole('cell', { name: 'Chatbot Arena', exact: true }).waitFor()
+  await accessibility('data_lab')
+  done.push('Data Lab searching, sorting, feature filtering and real CSV export')
+
+  await nav('EcoMind Academy')
+  await page.getByRole('button', { name: 'Créer mon parcours' }).click()
+  await page.getByRole('heading', { name: 'o3 · OpenAI' }).waitFor()
+  assert(await page.getByRole('link', { name: 'Ouvrir Prompt engineering' }).first().getAttribute('href'))
+  await page.getByLabel('Format', { exact: true }).selectOption('certification')
+  await page.getByRole('heading', { name: /AI Fundamentals/ }).last().waitFor()
+  await accessibility('academy')
+  done.push('Academy provider path, official links and library format filter')
+
+  await nav('Méthodologie & conformité')
+  await page.getByRole('cell', { name: 'Publication à effectuer' }).waitFor()
+  await accessibility('methodology')
+  done.push('Jury methodology and submission status')
+
+  await nav('Trouver mon IA', 'Trouver mon IA optimale')
+  await page.getByRole('button', { name: 'Réglages avancés' }).click()
+  await page.getByRole('button', { name: 'Courrier ministériel' }).click()
+  await page.getByRole('button', { name: 'Continuer' }).click()
+  await page.getByLabel('Délai maximal avant la réponse (s)').fill('8')
+  await page.getByRole('button', { name: 'Continuer' }).click()
+  await page.getByRole('button', { name: 'Trouver mon IA optimale' }).click()
+  await heading('Aucun modèle admissible', 2)
+  await page.getByRole('link', { name: 'Revoir mes contraintes' }).click()
+  await heading('Trouver mon IA optimale')
+  await page.getByRole('button', { name: 'Réglages avancés' }).click()
+  await page.getByRole('button', { name: 'Réinitialiser' }).click()
+  assert.equal(await page.getByLabel('Organisation').inputValue(), 'municipality')
+  done.push('Explicit no-feasible state and form reset')
+
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto(new URL('#overview', base).href)
+  await heading('Vue d’ensemble')
+  await page.getByText('Lignes nettoyées', { exact: true }).waitFor()
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await snapshot('mobile-overview')
+  await page.getByRole('button', { name: 'Afficher le menu' }).click()
+  await nav('Trouver mon IA', 'Trouver mon IA optimale')
+  await page.getByRole('button', { name: 'Excel', exact: true }).waitFor()
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+  await snapshot('mobile-finder')
+  await accessibility('finder_mobile')
+  done.push('Mobile navigation and overflow at 390 CSS pixels')
+
+  let unblock
+  const delay = new Promise(resolve => { unblock = resolve })
+  await page.route('**/api/dataset/summary', async route => {
+    await delay
+    await route.fulfill({ status: 503, contentType: 'application/json', body: '{"detail":"Données temporairement indisponibles."}' })
+  })
+  await page.reload()
+  await page.getByRole('button', { name: 'Afficher le menu' }).click()
+  await nav('Vue d’ensemble')
+  await page.getByRole('status', { name: 'Chargement des données' }).first().waitFor()
+  unblock()
+  await page.getByText('Données temporairement indisponibles.', { exact: true }).waitFor()
+  await page.unroute('**/api/dataset/summary')
+  await page.getByRole('button', { name: 'Réessayer' }).click()
+  await page.getByText('Lignes nettoyées', { exact: true }).waitFor()
+  done.push('API failure and recovery')
+  assert.match(await (await page.request.get(new URL('/docs', base).href)).text(), /Swagger UI/)
+  const schema = await (await page.request.get(new URL('/openapi.json', base).href)).json()
+  assert(schema.paths['/api/recommend'].post)
+  assert(schema.paths['/api/recommend-prompt'].post)
+  done.push('Swagger HTML and OpenAPI contracts through the frontend proxy')
+
+  assert.deepEqual(pageErrors, [])
+  assert.deepEqual(Object.values(a11y).flat(), [], JSON.stringify(a11y))
+  console.log(`${done.length} browser workflows passed`)
+} finally {
+  await writeFile(path.join(output, 'audit.json'), JSON.stringify({ workflows: done, pageErrors, accessibility: a11y }, null, 2))
+  await browser.close()
+}

@@ -1,0 +1,456 @@
+{
+  "preferred": "gradient_boosting",
+  "labels": {
+    "ridge": "Ridge Regression",
+    "random_forest": "Random Forest",
+    "extra_trees": "Extra Trees",
+    "gradient_boosting": "HistGradientBoosting",
+    "dummy": "DummyRegressor",
+    "last_known": "Dernière observation connue"
+  },
+  "scores": {
+    "ridge": {
+      "validation": {
+        "energy": {
+          "mae": 1.8012827002098057,
+          "rmse": 2.1986431045081973,
+          "r2": 0.8996693546684392,
+          "normalized_mae": 0.31791814444501226
+        },
+        "carbon": {
+          "mae": 0.5989797961880668,
+          "rmse": 0.6965584541580254,
+          "r2": 0.9081728072937161,
+          "normalized_mae": 0.29040474798237204
+        },
+        "water": {
+          "mae": 8.716912471631979,
+          "rmse": 11.598299718987994,
+          "r2": 0.8832611472837157,
+          "normalized_mae": 0.32272935512901
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 1.5151645327259202,
+          "rmse": 2.0309724237350504,
+          "r2": 0.8879893737878012,
+          "normalized_mae": 0.26741959866544684
+        },
+        "carbon": {
+          "mae": 0.5354122479556003,
+          "rmse": 0.7470226388815685,
+          "r2": 0.873521798137335,
+          "normalized_mae": 0.25958514781924635
+        },
+        "water": {
+          "mae": 7.339954293446935,
+          "rmse": 10.709987157224184,
+          "r2": 0.8714184233462526,
+          "normalized_mae": 0.27174974206859825
+        }
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "energy": {
+          "mae": 1.0167181643038135,
+          "rmse": 1.469723394788272,
+          "r2": 0.9551672536041618,
+          "normalized_mae": 0.17944609815070042
+        },
+        "carbon": {
+          "mae": 0.35752391277153495,
+          "rmse": 0.512733483875281,
+          "r2": 0.9502446790727229,
+          "normalized_mae": 0.1733391383930583
+        },
+        "water": {
+          "mae": 4.17401748422163,
+          "rmse": 6.690392738931385,
+          "r2": 0.961155459285864,
+          "normalized_mae": 0.15453613597290827
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 0.928833608184988,
+          "rmse": 1.4463112641094364,
+          "r2": 0.943196550607869,
+          "normalized_mae": 0.1639348766176139
+        },
+        "carbon": {
+          "mae": 0.3225474107168848,
+          "rmse": 0.4994504734216294,
+          "r2": 0.9434629669524701,
+          "normalized_mae": 0.15638140070452966
+        },
+        "water": {
+          "mae": 4.103197365899284,
+          "rmse": 6.898294077481359,
+          "r2": 0.9466561624188727,
+          "normalized_mae": 0.15191413750834737
+        }
+      }
+    },
+    "extra_trees": {
+      "validation": {
+        "energy": {
+          "mae": 1.014007920750451,
+          "rmse": 1.4935648306308904,
+          "r2": 0.9537009279530445,
+          "normalized_mae": 0.17896775257985878
+        },
+        "carbon": {
+          "mae": 0.355401416114508,
+          "rmse": 0.5169343517466343,
+          "r2": 0.9494260402419177,
+          "normalized_mae": 0.17231008347217444
+        },
+        "water": {
+          "mae": 4.14212039405437,
+          "rmse": 6.623517078297723,
+          "r2": 0.9619281406931431,
+          "normalized_mae": 0.1533551986428992
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 0.9186997416047861,
+          "rmse": 1.4512334335327877,
+          "r2": 0.9428092591892075,
+          "normalized_mae": 0.16214629559207258
+        },
+        "carbon": {
+          "mae": 0.31542958037425056,
+          "rmse": 0.49885303697478456,
+          "r2": 0.943598143847685,
+          "normalized_mae": 0.15293044669908776
+        },
+        "water": {
+          "mae": 4.059109956367933,
+          "rmse": 6.819009030531374,
+          "r2": 0.9478753228801555,
+          "normalized_mae": 0.1502818736427108
+        }
+      }
+    },
+    "gradient_boosting": {
+      "validation": {
+        "energy": {
+          "mae": 0.9952555004810866,
+          "rmse": 1.4687120280851529,
+          "r2": 0.9552289342527363,
+          "normalized_mae": 0.17565803631200422
+        },
+        "carbon": {
+          "mae": 0.3509078913827319,
+          "rmse": 0.506048541890047,
+          "r2": 0.9515336261586567,
+          "normalized_mae": 0.17013147757329655
+        },
+        "water": {
+          "mae": 4.062742859076207,
+          "rmse": 6.543771150811321,
+          "r2": 0.9628393782725628,
+          "normalized_mae": 0.15041637589360562
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 0.9103795121660264,
+          "rmse": 1.4436493122018883,
+          "r2": 0.943405452943303,
+          "normalized_mae": 0.1606778132132549
+        },
+        "carbon": {
+          "mae": 0.3168050521435887,
+          "rmse": 0.49509594534473994,
+          "r2": 0.9444445212041713,
+          "normalized_mae": 0.1535973198308254
+        },
+        "water": {
+          "mae": 3.9924188286712874,
+          "rmse": 6.781210436456999,
+          "r2": 0.9484515881012838,
+          "normalized_mae": 0.1478127442687026
+        }
+      }
+    },
+    "dummy": {
+      "validation": {
+        "energy": {
+          "mae": 4.809453056941717,
+          "rmse": 7.03607046413137,
+          "r2": -0.02750629148013961,
+          "normalized_mae": 0.8488464312016152
+        },
+        "carbon": {
+          "mae": 1.6150383767330851,
+          "rmse": 2.3038812690279906,
+          "r2": -0.004561107316927382,
+          "normalized_mae": 0.7830227593015011
+        },
+        "water": {
+          "mae": 24.104186535869378,
+          "rmse": 34.33793562422037,
+          "r2": -0.023234395150433018,
+          "normalized_mae": 0.8924178832753706
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 4.369145997707124,
+          "rmse": 6.07971142336661,
+          "r2": -0.003730459137214037,
+          "normalized_mae": 0.7711342524072496
+        },
+        "carbon": {
+          "mae": 1.5579434036296593,
+          "rmse": 2.1207562015508743,
+          "r2": -0.019364833132027748,
+          "normalized_mae": 0.7553412725791097
+        },
+        "water": {
+          "mae": 21.829209216653265,
+          "rmse": 29.92349795692475,
+          "r2": -0.0037500180450480425,
+          "normalized_mae": 0.8081905877102148
+        }
+      }
+    },
+    "last_known": {
+      "validation": {
+        "energy": {
+          "mae": 4.6686301548339917e-17,
+          "rmse": 4.0726289067798977e-16,
+          "r2": 1.0,
+          "normalized_mae": 8.239918341257454e-18
+        },
+        "carbon": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "r2": 1.0,
+          "normalized_mae": 0.0
+        },
+        "water": {
+          "mae": 9.337260309667983e-17,
+          "rmse": 8.145257813559795e-16,
+          "r2": 1.0,
+          "normalized_mae": 3.4569671408512823e-18
+        }
+      },
+      "test": {
+        "energy": {
+          "mae": 0.06928350478186701,
+          "rmse": 0.26495204985537757,
+          "r2": 0.9980937241776864,
+          "normalized_mae": 0.012228221188341366
+        },
+        "carbon": {
+          "mae": 0.02712576379598555,
+          "rmse": 0.1171424021311349,
+          "r2": 0.9968898852961531,
+          "normalized_mae": 0.013151446257678421
+        },
+        "water": {
+          "mae": 0.36022147242768293,
+          "rmse": 1.5040972608052539,
+          "r2": 0.9974639799236291,
+          "normalized_mae": 0.013336607873320026
+        }
+      }
+    }
+  },
+  "aggregates": {
+    "ridge": {
+      "validation": 0.31035074918546474,
+      "test": 0.2662514961844305
+    },
+    "random_forest": {
+      "validation": 0.16910712417222232,
+      "test": 0.1574101382768303
+    },
+    "extra_trees": {
+      "validation": 0.16821101156497745,
+      "test": 0.15511953864462372
+    },
+    "gradient_boosting": {
+      "validation": 0.16540196325963546,
+      "test": 0.1540292924375943
+    },
+    "dummy": {
+      "validation": 0.841429024592829,
+      "test": 0.7782220375655248
+    },
+    "last_known": {
+      "validation": 3.898961827369579e-18,
+      "test": 0.012905425106446605
+    }
+  },
+  "importance": [
+    {
+      "feature": "Model",
+      "importance": 0.6197470998410636,
+      "std": 0.004593510377585962
+    },
+    {
+      "feature": "Size",
+      "importance": 0.36035671213830023,
+      "std": 0.005692569768934132
+    },
+    {
+      "feature": "Company",
+      "importance": 0.11289501275232276,
+      "std": 0.0012704682092724658
+    },
+    {
+      "feature": "ContextWindow",
+      "importance": 0.051035912512398925,
+      "std": 0.001528570026297203
+    },
+    {
+      "feature": "Host",
+      "importance": 0.009094443985780973,
+      "std": 0.000524511806095191
+    },
+    {
+      "feature": "Hardware",
+      "importance": 0.008622092833371934,
+      "std": 0.00035818316207413816
+    },
+    {
+      "feature": "Query Length",
+      "importance": 0.0,
+      "std": 0.0
+    }
+  ],
+  "metadata": {
+    "seed": 42,
+    "preferred": "gradient_boosting",
+    "python": "3.10.11",
+    "scikit_learn": "1.6.1",
+    "predictors": [
+      "Model",
+      "Company",
+      "Size",
+      "Hardware",
+      "Host",
+      "ContextWindow",
+      "Query Length"
+    ],
+    "targets": [
+      "Mean Combined Energy (Wh)",
+      "Mean Combined Carbon (gCO2e)",
+      "Mean Combined Water (Site & Source, mL)"
+    ],
+    "excluded_incomplete_rows": 5,
+    "normalization": {
+      "energy": 5.66586944370317,
+      "carbon": 2.062568881361491,
+      "water": 27.009977038337343
+    },
+    "selection_metric": "Mean of target MAE divided by mean absolute training target",
+    "selection_scope": "Four learned regressors, selected using validation only",
+    "validation_trials": {
+      "ridge": [
+        {
+          "overrides": {},
+          "validation_mean_normalized_mae": 0.31278421889796887,
+          "training_seconds": 0.13998419999552425
+        },
+        {
+          "overrides": {
+            "alpha": 1
+          },
+          "validation_mean_normalized_mae": 0.31035074918546396,
+          "training_seconds": 0.1211328999925172
+        }
+      ],
+      "random_forest": [
+        {
+          "overrides": {},
+          "validation_mean_normalized_mae": 0.17036167648061154,
+          "training_seconds": 3.459188000007998
+        },
+        {
+          "overrides": {
+            "max_depth": 20,
+            "min_samples_leaf": 2
+          },
+          "validation_mean_normalized_mae": 0.16910712417222254,
+          "training_seconds": 3.4044244999968214
+        }
+      ],
+      "extra_trees": [
+        {
+          "overrides": {},
+          "validation_mean_normalized_mae": 0.17290495915274076,
+          "training_seconds": 6.677057600012631
+        },
+        {
+          "overrides": {
+            "max_depth": 22,
+            "min_samples_leaf": 1
+          },
+          "validation_mean_normalized_mae": 0.16821101156497734,
+          "training_seconds": 6.508532100007869
+        }
+      ],
+      "gradient_boosting": [
+        {
+          "overrides": {},
+          "validation_mean_normalized_mae": 0.1669476789785065,
+          "training_seconds": 4.323510000001988
+        },
+        {
+          "overrides": {
+            "estimator__max_iter": 140,
+            "estimator__max_leaf_nodes": 31
+          },
+          "validation_mean_normalized_mae": 0.16540196325963546,
+          "training_seconds": 5.292615400001523
+        }
+      ],
+      "dummy": [
+        {
+          "overrides": {},
+          "validation_mean_normalized_mae": 0.8414290245928369,
+          "training_seconds": 0.06877929999609478
+        }
+      ]
+    },
+    "test_policy": "Models frozen after train; final test evaluated after selection",
+    "last_known_fallback_rows": {
+      "validation": 0,
+      "test": 0
+    },
+    "settings": {
+      "ridge": "Ridge(alpha=1)",
+      "random_forest": "RandomForestRegressor(max_depth=20, min_samples_leaf=2, n_estimators=45,\n                      n_jobs=2, random_state=42)",
+      "extra_trees": "ExtraTreesRegressor(max_depth=22, n_estimators=50, n_jobs=2, random_state=42)",
+      "gradient_boosting": "MultiOutputRegressor(estimator=HistGradientBoostingRegressor(early_stopping=False,\n                                                             max_iter=140,\n                                                             min_samples_leaf=15,\n                                                             random_state=42))",
+      "dummy": "DummyRegressor()"
+    },
+    "splits": {
+      "train": {
+        "dates": 281,
+        "start": "2025-09-10",
+        "end": "2026-07-20",
+        "rows": 50239
+      },
+      "validation": {
+        "dates": 60,
+        "start": "2026-07-21",
+        "end": "2026-09-18",
+        "rows": 3120
+      },
+      "test": {
+        "dates": 61,
+        "start": "2026-09-19",
+        "end": "2026-11-18",
+        "rows": 6562
+      }
+    }
+  }
+}

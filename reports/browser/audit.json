@@ -1,0 +1,31 @@
+{
+  "workflows": [
+    "Default prompt-first workflow, input type, detected task, and text kept out of browser storage",
+    "Overview API charts, theme switch and persistence",
+    "Finder steps, input-specific tasks, sliders, real recommendation, clipboard, sorting and JSON export",
+    "Environmental simulator, volume, baseline and metric controls",
+    "ML Lab metrics, target and holdout controls, and live predictions",
+    "OPTIMA ranking, full catalog coverage, and changing predictor and target",
+    "Data Lab searching, sorting, feature filtering and real CSV export",
+    "Academy provider path, official links and library format filter",
+    "Jury methodology and submission status",
+    "Explicit no-feasible state and form reset",
+    "Mobile navigation and overflow at 390 CSS pixels",
+    "API failure and recovery",
+    "Swagger HTML and OpenAPI contracts through the frontend proxy"
+  ],
+  "pageErrors": [],
+  "accessibility": {
+    "finder_quick": [],
+    "overview_light": [],
+    "overview_dark": [],
+    "finder": [],
+    "recommendation": [],
+    "simulator": [],
+    "ml_lab": [],
+    "data_lab": [],
+    "academy": [],
+    "methodology": [],
+    "finder_mobile": []
+  }
+}

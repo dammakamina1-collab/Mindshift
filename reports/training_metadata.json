@@ -1,0 +1,128 @@
+{
+  "seed": 42,
+  "preferred": "gradient_boosting",
+  "python": "3.10.11",
+  "scikit_learn": "1.6.1",
+  "predictors": [
+    "Model",
+    "Company",
+    "Size",
+    "Hardware",
+    "Host",
+    "ContextWindow",
+    "Query Length"
+  ],
+  "targets": [
+    "Mean Combined Energy (Wh)",
+    "Mean Combined Carbon (gCO2e)",
+    "Mean Combined Water (Site & Source, mL)"
+  ],
+  "excluded_incomplete_rows": 5,
+  "normalization": {
+    "energy": 5.66586944370317,
+    "carbon": 2.062568881361491,
+    "water": 27.009977038337343
+  },
+  "selection_metric": "Mean of target MAE divided by mean absolute training target",
+  "selection_scope": "Four learned regressors, selected using validation only",
+  "validation_trials": {
+    "ridge": [
+      {
+        "overrides": {},
+        "validation_mean_normalized_mae": 0.31278421889796887,
+        "training_seconds": 0.13998419999552425
+      },
+      {
+        "overrides": {
+          "alpha": 1
+        },
+        "validation_mean_normalized_mae": 0.31035074918546396,
+        "training_seconds": 0.1211328999925172
+      }
+    ],
+    "random_forest": [
+      {
+        "overrides": {},
+        "validation_mean_normalized_mae": 0.17036167648061154,
+        "training_seconds": 3.459188000007998
+      },
+      {
+        "overrides": {
+          "max_depth": 20,
+          "min_samples_leaf": 2
+        },
+        "validation_mean_normalized_mae": 0.16910712417222254,
+        "training_seconds": 3.4044244999968214
+      }
+    ],
+    "extra_trees": [
+      {
+        "overrides": {},
+        "validation_mean_normalized_mae": 0.17290495915274076,
+        "training_seconds": 6.677057600012631
+      },
+      {
+        "overrides": {
+          "max_depth": 22,
+          "min_samples_leaf": 1
+        },
+        "validation_mean_normalized_mae": 0.16821101156497734,
+        "training_seconds": 6.508532100007869
+      }
+    ],
+    "gradient_boosting": [
+      {
+        "overrides": {},
+        "validation_mean_normalized_mae": 0.1669476789785065,
+        "training_seconds": 4.323510000001988
+      },
+      {
+        "overrides": {
+          "estimator__max_iter": 140,
+          "estimator__max_leaf_nodes": 31
+        },
+        "validation_mean_normalized_mae": 0.16540196325963546,
+        "training_seconds": 5.292615400001523
+      }
+    ],
+    "dummy": [
+      {
+        "overrides": {},
+        "validation_mean_normalized_mae": 0.8414290245928369,
+        "training_seconds": 0.06877929999609478
+      }
+    ]
+  },
+  "test_policy": "Models frozen after train; final test evaluated after selection",
+  "last_known_fallback_rows": {
+    "validation": 0,
+    "test": 0
+  },
+  "settings": {
+    "ridge": "Ridge(alpha=1)",
+    "random_forest": "RandomForestRegressor(max_depth=20, min_samples_leaf=2, n_estimators=45,\n                      n_jobs=2, random_state=42)",
+    "extra_trees": "ExtraTreesRegressor(max_depth=22, n_estimators=50, n_jobs=2, random_state=42)",
+    "gradient_boosting": "MultiOutputRegressor(estimator=HistGradientBoostingRegressor(early_stopping=False,\n                                                             max_iter=140,\n                                                             min_samples_leaf=15,\n                                                             random_state=42))",
+    "dummy": "DummyRegressor()"
+  },
+  "splits": {
+    "train": {
+      "dates": 281,
+      "start": "2025-09-10",
+      "end": "2026-07-20",
+      "rows": 50239
+    },
+    "validation": {
+      "dates": 60,
+      "start": "2026-07-21",
+      "end": "2026-09-18",
+      "rows": 3120
+    },
+    "test": {
+      "dates": 61,
+      "start": "2026-09-19",
+      "end": "2026-11-18",
+      "rows": 6562
+    }
+  }
+}

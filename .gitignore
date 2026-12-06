@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+node_modules/
+.npm-cache/
+dist/
+tmp/
+*.log
+artifacts/models/*.joblib
+data/processed/*.csv
+reports/ml_predictions.csv
+/master_environmental_dataset*.csv
+/Cahier_des_charges*.pdf

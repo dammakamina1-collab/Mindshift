@@ -1,0 +1,110 @@
+feature,retained,role,rationale
+SnapshotDate,True,Identification; visualization,Preserves observation identity or labels the output budget
+Model,True,Predictor; visualization,Known catalog metadata or selected output budget
+API ID,True,Identification; visualization,Preserves observation identity or labels the output budget
+Company,True,Predictor; visualization,Known catalog metadata or selected output budget
+Size,True,Predictor; visualization,Known catalog metadata or selected output budget
+Hardware,True,Predictor; visualization,Known catalog metadata or selected output budget
+Host,True,Predictor; visualization,Known catalog metadata or selected output budget
+length,True,Identification; visualization,Preserves observation identity or labels the output budget
+Query Length,True,Predictor; visualization,Known catalog metadata or selected output budget
+AA-LCR (Long Context Reasoning),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+AA-OmniscienceAccuracy,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+AA-OmniscienceNon-HallucinationRate,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+AIME 2024 (Competition Math),False,Excluded,Outside the reviewed feature allowlist
+AIME 2025 (Competition Math),False,Excluded,Outside the reviewed feature allowlist
+APEX-Agents-AA,False,Excluded,Outside the reviewed feature allowlist
+Artificial Analysis Intelligence Index,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+ArtificialAnalysisOmniscience Index,False,Excluded,Outside the reviewed feature allowlist
+Atlantic Flight Equiv. – 100B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Atlantic Flight Equiv. – 1B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Atlantic Flight Equiv. – 50B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+CIF,False,Excluded,Outside the reviewed feature allowlist
+Carbon Emissions of 1 Billion Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Carbon Emissions of 100 Billion Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Carbon Emissions of 50 Billion Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Chatbot Arena,False,Excluded,Entirely empty after missing marker normalization
+ContextWindow,True,Predictor; visualization,Known catalog metadata or selected output budget
+CritPt (Physics Reasoning),False,Excluded,Outside the reviewed feature allowlist
+Energy Consumption of 1 Billion Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+Energy Consumption of 100 Billion Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+Energy Consumption of 50 Billion Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+First AnswerToken (s),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+GDPval-AA,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+GPQA Diamond (Scientific Reasoning),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+GPUs Power Draw,False,Excluded,Outside the reviewed feature allowlist
+Gasoline Car Equiv. – 100B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Gasoline Car Equiv. – 1B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Gasoline Car Equiv. – 50B Prompts (TonsCO2e),False,Excluded,Projection or environmental equivalent derived from target quantities
+Household Energy Equiv. – 100B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+Household Energy Equiv. – 1B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+Household Energy Equiv. – 50B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+HumanEval (Coding),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+Humanity's Last Exam (Reasoning & Knowledge),False,Excluded,Outside the reviewed feature allowlist
+IFBench (Instruction Following),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+LiveCodeBench (Coding),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+MMLU-Pro (Reasoning & Knowledge),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+MMMU-Pro (Visual Reasoning),False,Excluded,Outside the reviewed feature allowlist
+Math 500 (Competition Math),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+Max GPU Power Utilization,False,Excluded,Outside the reviewed feature allowlist
+Mean Combined Carbon (gCO2e),True,Target,Combined per-query mean in native units
+Mean Combined Energy (Wh),True,Target,Combined per-query mean in native units
+"Mean Combined Water (Site & Source, mL)",True,Target,Combined per-query mean in native units
+"Mean Combined Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Combined Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Mean Max Carbon (gCO2e),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Mean Max Energy (Wh),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Max Water (Site & Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Max Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Max Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Mean Min Carbon (gCO2e),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Mean Min Energy (Wh),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Min Water (Site & Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Min Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Mean Min Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+MedianFirst Chunk (s),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+MedianTokens/s,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+Min GPU Power Utilization,False,Excluded,Outside the reviewed feature allowlist
+Non-GPU Power Utilization,False,Excluded,Outside the reviewed feature allowlist
+Non-GPUs Power Draw,False,Excluded,Outside the reviewed feature allowlist
+Olympic Swimming Pools Equiv. – 100B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+Olympic Swimming Pools Equiv. – 1B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+Olympic Swimming Pools Equiv. – 50B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+P25First Chunk (s),False,Excluded,Outside the reviewed feature allowlist
+P25Tokens/s,False,Excluded,Outside the reviewed feature allowlist
+P5First Chunk (s),False,Excluded,Outside the reviewed feature allowlist
+P5Tokens/s,True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+P75First Chunk (s),False,Excluded,Outside the reviewed feature allowlist
+P75Tokens/s,False,Excluded,Outside the reviewed feature allowlist
+P95First Chunk (s),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+P95Tokens/s,False,Excluded,Outside the reviewed feature allowlist
+PUE,False,Excluded,Outside the reviewed feature allowlist
+People Annual Drinking Water Equiv. – 100B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+People Annual Drinking Water Equiv. – 1B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+People Annual Drinking Water Equiv. – 50B Prompts (kL),False,Excluded,Projection or environmental equivalent derived from target quantities
+SciCode (Coding),True,Recommendation; visualization,Task or constraint evidence. Performance can determine the footprint estimates.
+Std Combined Carbon (gCO2e),True,Visualization,"Dataset standard deviation, excluded from prediction"
+Std Combined Energy (Wh),True,Visualization,"Dataset standard deviation, excluded from prediction"
+"Std Combined Water (Site & Source, mL)",True,Visualization,"Dataset standard deviation, excluded from prediction"
+"Std Combined Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Combined Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Std Max Carbon (gCO2e),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Std Max Energy (Wh),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Max Water (Site & Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Max Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Max Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Std Min Carbon (gCO2e),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Std Min Energy (Wh),False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Min Water (Site & Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Min Water (Site, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+"Std Min Water (Source, mL)",False,Excluded,"Related environmental outcome or uncertainty, excluded to prevent leakage"
+Terminal-Bench Hard (Agentic Coding & Terminal Use),False,Excluded,Outside the reviewed feature allowlist
+University Energy Equiv. – 100B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+University Energy Equiv. – 1B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+University Energy Equiv. – 50B Prompts (MWh),False,Excluded,Projection or environmental equivalent derived from target quantities
+WUE (Site),False,Excluded,Outside the reviewed feature allowlist
+WUE (Source),False,Excluded,Outside the reviewed feature allowlist
+Water Consumption of 1 Billion Prompts (Kiloliter),False,Excluded,Projection or environmental equivalent derived from target quantities
+Water Consumption of 100 Billion Prompts (Kiloliter),False,Excluded,Projection or environmental equivalent derived from target quantities
+Water Consumption of 50 Billion Prompts (Kiloliter),False,Excluded,Projection or environmental equivalent derived from target quantities
+𝜏²-Bench Telecom (Agentic Tool Use),False,Excluded,Outside the reviewed feature allowlist
