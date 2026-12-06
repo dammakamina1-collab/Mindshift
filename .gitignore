@@ -13,3 +13,5 @@ data/processed/*.csv
 reports/ml_predictions.csv
 /master_environmental_dataset*.csv
 /Cahier_des_charges*.pdf
+*.zip
+venv/
